@@ -209,6 +209,77 @@ footer .sns a{width:44px;height:44px;border:1px solid var(--line);border-radius:
   .sticky-cta.show{transform:none}
 }
 @media (prefers-reduced-motion:reduce){.sticky-cta{transition:none}}
+/* ===== v3 ===== */
+section.soft{background:var(--soft2);border-block:1px solid var(--line)}
+/* hero figure */
+/* checklist */
+.worries-sec{background:var(--soft2);border-block:1px solid var(--line)}
+.checks{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:12px;max-width:860px;margin:0 auto}
+.checks li label{background:#fff;border:1px solid var(--line);border-radius:10px;padding:16px 18px;display:flex;align-items:center;gap:14px;font-weight:500;font-size:16px;cursor:pointer;transition:border-color .15s,background .15s}
+.checks input{position:absolute;opacity:0;width:1px;height:1px}
+.checks input:checked~.box{background:var(--main)}
+.checks li label:has(input:checked){border-color:var(--main);background:var(--soft)}
+.checks input:focus-visible~.box{outline:2px solid var(--main);outline-offset:3px}
+.check-result .cnt{font-size:14px;color:#C4CFD4}
+.check-result .cnt b{color:#fff;font-size:18px}
+.checks .box{flex:none;width:22px;height:22px;border:2px solid var(--main);border-radius:5px;position:relative}
+.checks .box::after{content:"";position:absolute;left:5px;top:1px;width:7px;height:12px;border:solid #fff;border-width:0 3px 3px 0;transform:rotate(45deg);opacity:0}
+.checks input:checked~.box::after{opacity:1}
+.check-result{max-width:860px;margin:22px auto 0;background:var(--navy);color:#fff;border-radius:12px;padding:20px 24px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.check-result p{font-size:17px}
+.check-result b{color:#F3B49B;font-size:20px}
+.check-result .btn.primary{background:#fff;color:var(--navy)}
+/* steps with images */
+.stp{padding:0;overflow:hidden;gap:0}
+.stp-img{background:#FBFBFA;border-bottom:1px solid var(--line);aspect-ratio:3/2;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.stp-img img{width:100%;height:100%;object-fit:cover}
+.stp-svg{width:88%;height:auto}
+.stp-body{padding:20px 22px 22px;display:flex;flex-direction:column;gap:8px;flex:1}
+/* numbers (dark) */
+.numbers{background:var(--navy);color:#fff}
+.numbers h2{color:#fff}
+.numbers .sec-head p{color:#C4CFD4}
+.label.light{color:#9FC6D4}
+.ex2{background:#2B3E47;border:1px solid #3A525D;border-radius:14px;padding:28px;display:flex;flex-direction:column;gap:12px}
+.ex2-k{font-size:15px;font-weight:700;color:#F3B49B}
+.ex2-v{font-size:56px;font-weight:900;line-height:1.1;color:#fff;font-variant-numeric:tabular-nums;letter-spacing:-.01em}
+.ex2-v small{font-size:18px;font-weight:700;margin-left:4px;color:#D5DEE2}
+.ex2 h3{font-size:18px;color:#fff;margin-top:6px}
+.ex2 p{color:#D5DEE2;font-size:15px}
+.ex2-stats{display:flex;flex-wrap:wrap;gap:8px}
+.ex2-stats span{background:#22323A;border:1px solid #3A525D;border-radius:6px;padding:4px 10px;font-size:13px;color:#C4CFD4}
+.ex2-stats b{color:#fff;margin-left:4px}
+.ex2-f{font-size:12px;color:#9AAAB2}
+.ex2 .ex2-so{color:#9FC6D4;font-weight:700}
+.numbers-note{margin-top:14px;font-size:13px;color:#9AAAB2}
+/* comparison */
+.cmp-wrap{overflow-x:auto}
+.cmp{width:100%;border-collapse:separate;border-spacing:0;min-width:560px;font-size:15px}
+.cmp th,.cmp td{padding:14px 12px;border-bottom:1px solid var(--line);text-align:center}
+.cmp tbody th{text-align:left;font-weight:500}
+.cmp thead th{font-size:14px;color:var(--muted);font-weight:700;vertical-align:bottom;line-height:1.5}
+.cmp td{font-size:18px;color:var(--ink)}
+.cmp td.x{color:#B5BCC2}
+.cmp td small{display:block;font-size:11px;color:var(--main-d);font-weight:700;line-height:1.4}
+.cmp .me{background:var(--soft);color:var(--main-d);font-weight:900}
+.cmp thead .me{background:var(--main);color:#fff;border-radius:10px 10px 0 0;font-size:15px}
+.cmp tbody tr:last-child .me{border-radius:0 0 10px 10px}
+/* profile quote */
+.quote{font-size:26px;font-weight:900;line-height:1.5;margin:8px 0 4px;color:var(--ink)}
+@media (max-width:760px){
+  .checks{grid-template-columns:1fr}
+  .checks li label{font-size:15px;padding:14px 16px}
+  .check-result{padding:18px}
+  .check-result .btn{width:100%}
+  .ex2{padding:22px}
+  .ex2-v{font-size:44px}
+  .cmp{min-width:0;font-size:12.5px}
+  .cmp th,.cmp td{padding:10px 6px}
+  .cmp td{font-size:15px}
+  .cmp thead th{font-size:12px}
+  .quote{font-size:21px}
+}
+
 </style>
 </head>
 <body>
@@ -246,29 +317,34 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </div>
         <div class="assure"><span>初回相談は無料（オンライン60分）</span><span>売り込みはしません</span><span>NDA締結可</span></div>
       </div>
-      <img class="hero-img" src="images/top.png" alt="量（書類の山）より、質（輝くダイヤ）を選ぶイラスト">
+      <img class="hero-img" src="images/top.png" alt="書類の山とダイヤを持つ女性のイラスト">
     </div>
   </section>
 
-  <!-- 悩み -->
-  <section>
+  <!-- 悩み：チェックリスト -->
+  <section class="worries-sec">
     <div class="wrap">
-      <div class="sec-head">
-        <div class="label">よくある相談</div>
+      <div class="sec-head center">
+        <div class="label">チェックしてみてください</div>
         <h2>忙しいのに、売上が伸びない。<br>どこから直せばいい？</h2>
-        <p>こんな状態に、心当たりはありませんか。</p>
       </div>
-      <div class="worries">
-        <div class="card worry"><span class="tag">業務</span><ul><li>登録や集計だけで1日が終わる</li><li>Excelやツールが増えて、管理しきれない</li></ul></div>
-        <div class="card worry"><span class="tag">在庫</span><ul><li>在庫の数字を見るのに時間がかかる</li><li>売れ筋の欠品に、あとから気づく</li></ul></div>
-        <div class="card worry"><span class="tag">販促・PR・広告</span><ul><li>どの商品を推すか、感覚で決めている</li><li>セールをしないと売れない</li></ul></div>
+      <ul class="checks">
+        <li><label><input type="checkbox" class="chk"><span class="box" aria-hidden="true"></span>登録や集計だけで1日が終わる</label></li>
+        <li><label><input type="checkbox" class="chk"><span class="box" aria-hidden="true"></span>在庫の数字を見るのに時間がかかる</label></li>
+        <li><label><input type="checkbox" class="chk"><span class="box" aria-hidden="true"></span>売れ筋の欠品に、あとから気づく</label></li>
+        <li><label><input type="checkbox" class="chk"><span class="box" aria-hidden="true"></span>どの商品を推すか、感覚で決めている</label></li>
+        <li><label><input type="checkbox" class="chk"><span class="box" aria-hidden="true"></span>セールをしないと売れない</label></li>
+        <li><label><input type="checkbox" class="chk"><span class="box" aria-hidden="true"></span>Excelやツールが増えて、管理しきれない</label></li>
+      </ul>
+      <div class="check-result">
+        <p><span class="cnt" aria-live="polite">当てはまった数：<b id="chkN">0</b> / 6</span><br><b>2つ以上</b>なら、在庫と販促がずれているサインです。</p>
+        <a class="btn primary small" href="/contact">初回無料相談で確かめる</a>
       </div>
-      <p class="worries-more">このほか、商品企画・価格設定・リピーター施策など、売上に関わることならご相談ください。</p>
     </div>
   </section>
 
   <!-- 進め方 -->
-  <section style="padding-top:0">
+  <section>
     <div class="wrap">
       <div class="sec-head">
         <div class="label">進め方</div>
@@ -276,57 +352,99 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <p>業務を整えて数字をすぐ見られる形にし、どの商品を、いつ、どう売るかを決めてから販促を打ちます。</p>
       </div>
       <div class="steps">
-        <div class="card stp"><div class="num">1</div><h3>数字を整える</h3><p>バラバラの売上・在庫データを、すぐ見られる形に。登録や集計の手間も減らします。</p><div class="what">業務整理・仕組み化</div></div>
+        <article class="card stp">
+          <div class="stp-img"><img src="images/efficiency.png" alt="散らかった業務が整理された状態のイラスト"></div>
+          <div class="stp-body"><div class="num">1</div><h3>数字を整える</h3><p>バラバラの売上・在庫データを、すぐ見られる形に。登録や集計の手間も減らします。</p><div class="what">業務整理・仕組み化</div></div>
+        </article>
         <div class="arrow" aria-hidden="true">→</div>
-        <div class="card stp"><div class="num">2</div><h3>売る商品を決める</h3><p>売れ筋・余っている商品・欠品しそうな商品を見極め、発注と在庫の持ち方を見直します。</p><div class="what">在庫管理・発注・MD</div></div>
+        <article class="card stp">
+          <div class="stp-img">
+            <svg viewBox="0 0 300 200" aria-hidden="true" class="stp-svg">
+              <g stroke="var(--ink)" stroke-width="2.2" fill="none" stroke-linecap="round"><path d="M40 170 H270"/><path d="M40 170 V30"/></g>
+              <g stroke="var(--ink)" stroke-width="2.2">
+                <rect x="62" y="60" width="34" height="110" rx="3" fill="var(--soft)"/>
+                <rect x="112" y="140" width="34" height="30" rx="3" fill="#fff"/>
+                <rect x="162" y="90" width="34" height="80" rx="3" fill="var(--soft)"/>
+                <rect x="212" y="120" width="34" height="50" rx="3" fill="#fff"/>
+              </g>
+              <g font-size="13" font-weight="700" text-anchor="middle" font-family="Noto Sans JP, sans-serif">
+                <text x="79" y="50" fill="var(--main-d)">売れ筋</text>
+                <text x="129" y="130" fill="var(--alert)">欠品間近</text>
+                <text x="229" y="110" fill="var(--muted)">余り</text>
+              </g>
+              <circle cx="129" cy="102" r="20" fill="none" stroke="var(--alert)" stroke-width="2.4" stroke-dasharray="5 4"/>
+            </svg>
+          </div>
+          <div class="stp-body"><div class="num">2</div><h3>売る商品を決める</h3><p>売れ筋・余っている商品・欠品しそうな商品を見極め、発注と在庫の持ち方を見直します。</p><div class="what">在庫管理・発注・MD</div></div>
+        </article>
         <div class="arrow" aria-hidden="true">→</div>
-        <div class="card stp"><div class="num">3</div><h3>販促・PR・広告を当てる</h3><p>在庫に合った打ち手を選び、売れる時期に集中させます。値引きに頼らない売り方へ。</p><div class="what">販促・PR・広告・SNS</div></div>
+        <article class="card stp">
+          <div class="stp-img"><img src="images/sales.png" alt="売上グラフが伸びていくイラスト"></div>
+          <div class="stp-body"><div class="num">3</div><h3>販促・PR・広告を当てる</h3><p>在庫に合った打ち手を選び、売れる時期に集中させます。値引きに頼らない売り方へ。</p><div class="what">販促・PR・広告・SNS</div></div>
+        </article>
       </div>
     </div>
   </section>
 
-  <!-- 例 -->
-  <section class="examples">
+  <!-- 数字で見ると -->
+  <section class="numbers">
     <div class="wrap">
       <div class="sec-head">
-        <div class="label">数字で見ると</div>
-        <h2>同じ「売上が伸びない」でも、原因は会社ごとに違います</h2>
+        <div class="label light">数字で見ると</div>
+        <h2>そのずれ、金額にするとこうなります</h2>
+        <p>年商1億円のブランドでの試算例です。</p>
       </div>
       <div class="ex-grid">
-        <article class="card ex">
-          <span class="tag">例① 在庫が足りない</span>
-          <h3>在庫回転も消化率も良い。<br>なのに、売上が伸びない。</h3>
-          <div class="stats">
-            <div class="stat"><div class="k">在庫回転率</div><div class="v">7.0<small>回/年</small></div></div>
-            <div class="stat"><div class="k">消化率</div><div class="v">92%</div></div>
-            <div class="stat"><div class="k">欠品率</div><div class="v alert">18%</div></div>
-          </div>
-          <p>数字が良いのは、実は「在庫が足りずに売り切った」だけかもしれません。</p>
-          <div class="loss"><span>逃した売上（年商1億円の場合）</span><span class="v">¥1,800万</span></div>
-          <div class="formula">逃した売上 ≒ 年商 × 欠品率</div>
-          <p class="so">→ 売れ筋の在庫を厚くすれば、年商の約18%を取り戻せる可能性</p>
+        <article class="ex2">
+          <div class="ex2-k">欠品で逃した売上</div>
+          <div class="ex2-v">¥1,800<small>万／年</small></div>
+          <h3>在庫回転も消化率も良いのに、売上が伸びない</h3>
+          <p>数字が良いのは、在庫が足りずに「売り切った」だけかもしれません。</p>
+          <div class="ex2-stats"><span>欠品率 <b>18%</b></span><span>消化率 <b>92%</b></span><span>在庫回転 <b>7.0回</b></span></div>
+          <div class="ex2-f">逃した売上 ≒ 年商 × 欠品率</div>
+          <p class="ex2-so">→ 売れ筋の在庫を厚くし、広告をそこに集中させる</p>
         </article>
-        <article class="card ex">
-          <span class="tag">例② セールに頼りすぎ</span>
-          <h3>売上は下がっていない。<br>でも、利益と在庫が悪化。</h3>
-          <div class="stats">
-            <div class="stat"><div class="k">在庫回転率</div><div class="v alert">3.0<small>回/年</small></div></div>
-            <div class="stat"><div class="k">消化率</div><div class="v alert">55%</div></div>
-            <div class="stat"><div class="k">セール売上の比率</div><div class="v alert">45%</div></div>
-          </div>
+        <article class="ex2">
+          <div class="ex2-k">値引きで消えた粗利</div>
+          <div class="ex2-v">¥1,350<small>万／年</small></div>
+          <h3>売上は下がっていない。でも、利益と在庫が悪化</h3>
           <p>定価で売れず、セールで在庫を減らす状態。在庫は年々積み上がります。</p>
-          <div class="loss"><span>値引きで消えた粗利（年商1億円の場合）</span><span class="v">¥1,350万</span></div>
-          <div class="formula">値引きロス ≒ 年商 × セール売上の比率 × 平均値引き率（30%）</div>
-          <p class="so">→ 発注量と販促の組み立てを見直し、定価で売れる比率を上げる</p>
+          <div class="ex2-stats"><span>セール比率 <b>45%</b></span><span>消化率 <b>55%</b></span><span>在庫回転 <b>3.0回</b></span></div>
+          <div class="ex2-f">値引きロス ≒ 年商 × セール売上の比率 × 平均値引き率（30%）</div>
+          <p class="ex2-so">→ 発注量と販促の組み立てを見直し、定価で売れる比率を上げる</p>
         </article>
       </div>
-      <p class="note" style="margin-top:14px">※ 例はいずれも架空の試算です。</p>
-      <div class="ex-foot"><a class="btn secondary" href="/contact">自社の数字で相談してみる</a></div>
+      <p class="numbers-note">※ 例はいずれも架空の試算です。</p>
+    </div>
+  </section>
+
+  <!-- 比較 -->
+  <section>
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="label">ほかの相談先との違い</div>
+        <h2>在庫と販促を、両方見られる</h2>
+        <p>広告の相談先は広告を、在庫の相談先は在庫を。FLOWDESKは、その間をつなぎます。</p>
+      </div>
+      <div class="cmp-wrap">
+        <table class="cmp">
+          <thead><tr><th></th><th>広告代理店</th><th>在庫・業務の<br>コンサル</th><th class="me">FLOWDESK</th></tr></thead>
+          <tbody>
+            <tr><th>在庫の数字を見る</th><td class="x">—</td><td>◎</td><td class="me">◎</td></tr>
+            <tr><th>販促・PR・広告の提案</th><td>◎</td><td class="x">—</td><td class="me">◎</td></tr>
+            <tr><th>何を・いつ売るかを決める</th><td>△</td><td>△</td><td class="me">◎</td></tr>
+            <tr><th>業務の整理・仕組み化</th><td class="x">—</td><td>◎</td><td class="me">◎</td></tr>
+            <tr><th>アパレル現場の経験</th><td>△</td><td>△</td><td class="me">◎<small>8年</small></td></tr>
+            <tr><th>広告の運用代行</th><td>◎</td><td class="x">—</td><td class="me">—<small>社内で回せる形に</small></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="note" style="margin-top:10px">※ 一般的な相談先の傾向です。会社によって異なります。</p>
     </div>
   </section>
 
   <!-- 支援内容 -->
-  <section id="service">
+  <section id="service" class="soft">
     <div class="wrap">
       <div class="sec-head">
         <div class="label">支援内容と料金</div>
@@ -355,7 +473,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   </section>
 
   <!-- 相談の流れ -->
-  <section id="flow" style="padding-top:0">
+  <section id="flow">
     <div class="wrap">
       <div class="sec-head">
         <div class="label">初回無料相談の流れ</div>
@@ -368,19 +486,19 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <div class="card step"><div class="n">STEP 4</div><h3>ご契約・スタート</h3><p>月1回の振り返りで、改善を進めます。</p></div>
       </div>
       <div class="card get">
-        <h3>無料相談で<br class="pc">わかること</h3>
+        <h3>無料相談で<br>わかること</h3>
         <ul><li>今の在庫・売上・販促の状態</li><li>優先して取り組む課題 1〜3つ</li><li>外部の支援が必要かどうか</li></ul>
       </div>
     </div>
   </section>
 
   <!-- 運営者 -->
-  <section id="profile" class="examples">
+  <section id="profile" class="soft">
     <div class="wrap profile">
       <div class="avatar"><img src="images/me.png" alt="運営者GAMIの似顔絵"></div>
       <div>
-        <div class="label">運営者</div>
-        <h2>GAMI ｜ 在庫から考える売上づくり</h2>
+        <div class="label">運営者 ｜ GAMI</div>
+        <p class="quote">「考える時間がない現場を、<br>8年見てきました。」</p>
         <div class="chips"><span class="tag">アパレル業界 8年</span><span class="tag">PR・広告運用・CRM</span><span class="tag">チームリーダー・マネージャー経験</span></div>
         <p>アパレル業界で8年、マーケターとしてPR・広告運用・CRMに携わってきました。勤務時間は登録・集計に追われ、肝心の「考える時間」が取れない。販促費や在庫を増やしても、売上が思うように伸びない。そんな現場を数多く見てきました。</p>
         <p>だから最初に数字を整え、在庫を見てから売り方を決める。提案はいつも、理想論ではなく「今日から無理なく続けられること」です。</p>
@@ -425,6 +543,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
 <div class="sticky-cta"><a class="btn primary" href="/contact">初回無料相談を申し込む</a></div>
 <script>
+// チェックリストの数を数える
+const chks=document.querySelectorAll('.chk'),chkN=document.getElementById('chkN');
+chks.forEach(c=>c.addEventListener('change',()=>{chkN.textContent=[...chks].filter(x=>x.checked).length;}));
 // スマホ：最初の画面のボタンが見えなくなったら、画面下の相談ボタンを出す
 const bar=document.querySelector('.sticky-cta'), heroCta=document.querySelector('.hero .cta-row');
 if('IntersectionObserver' in window){new IntersectionObserver(([e])=>bar.classList.toggle('show',!e.isIntersecting&&e.boundingClientRect.top<0)).observe(heroCta);}
