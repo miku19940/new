@@ -137,6 +137,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         });
         var data = await res.json();
         if(data.success){
+          window.dataLayer = window.dataLayer || [];
+          window.dataLayer.push({event:'download_submit'}); // Googleタグマネージャー：送信完了の合図
           form.parentNode.style.display = 'none';
           ready.style.display = 'block';
           window.scrollTo({top:0, behavior:'smooth'});

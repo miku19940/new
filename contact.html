@@ -122,6 +122,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         });
         var data = await res.json();
         if(data.success){
+          window.dataLayer = window.dataLayer || [];
+          window.dataLayer.push({event:'contact_submit'}); // Googleタグマネージャー：送信完了の合図
           form.style.display = 'none';
           msg.className = 'form-msg ok';
           msg.textContent = '送信しました。ありがとうございます。内容を確認のうえ、ご記入のメールアドレス宛にご連絡します。';
