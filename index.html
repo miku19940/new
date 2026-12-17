@@ -2,7 +2,7 @@
 <html lang="ja">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <!-- Google Tag Manager -->
 <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
 new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
@@ -35,576 +35,571 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"FLOWDESK","url":"https://flowdesk.jp/","description":"中小アパレル・D2Cの利益を残すためのコンサル","sameAs":["https://note.com/gami_flowdesk","https://x.com/gami_flowdesk"]}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Shippori+Mincho:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 :root{
-  --bg:#FCFCFB; --ink:#2A2E33; --muted:#697079; --line:#E4E7E8; --card:#FFFFFF;
-  --main:#3C7A90; --main-d:#2F6577; --illus:#4F97AF; --soft:#E2EEF2; --soft2:#F3F6F7;
-  --navy:#22323A; --alert:#C0562F;
-  --fs-hero:40px; --fs-h2:28px; --fs-h3:20px; --fs-body:16px; --fs-note:14px; --fs-label:12px;
+  --paper:#F1EEE9; --paper2:#E7E2DB; --greige:#8D867E; --greige-d:#6F6962; --ink:#2C2926; --sub:#6B655F;
+  --line:rgba(44,41,38,.18); --line-w:rgba(255,255,255,.35); --accent:#8A6F55;
+  --en:'Cormorant Garamond',serif; --ja:'Shippori Mincho',serif;
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{font-family:"Noto Sans JP","Yu Gothic","Hiragino Kaku Gothic ProN",Meiryo,sans-serif;background:var(--bg);color:var(--ink);font-size:var(--fs-body);line-height:1.85;-webkit-font-smoothing:antialiased}
+body{background:var(--paper);color:var(--ink);font-family:var(--ja);font-size:15px;line-height:2.1;letter-spacing:.06em;-webkit-font-smoothing:antialiased}
 a{color:inherit;text-decoration:none}
-h1,h2,h3,p,li,span,div{word-break:auto-phrase}
-img{max-width:100%;display:block}
-.wrap{max-width:1080px;margin:0 auto;padding:0 32px}
-.nb{white-space:nowrap}
+img{display:block;max-width:100%}
+.wrap{max-width:1120px;margin:0 auto;padding:0 40px}
+.en{font-family:var(--en);letter-spacing:.04em}
+.label{font-family:var(--en);font-size:15px;letter-spacing:.28em;text-transform:uppercase;color:var(--sub)}
+.label::after{content:"";display:inline-block;width:56px;height:1px;background:currentColor;vertical-align:middle;margin-left:16px;opacity:.6}
 
 /* header */
-header{position:sticky;top:0;z-index:20;background:rgba(252,252,251,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
-header .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
-.logo{font-weight:700;letter-spacing:.2em;font-size:17px}
-nav{display:flex;align-items:center;gap:28px;font-size:var(--fs-note)}
-nav a:not(.btn){color:var(--ink)}
-nav a:not(.btn):hover{color:var(--main)}
-.menu-btn{display:none;width:44px;height:44px;border:0;background:none;font-size:24px;color:var(--ink);cursor:pointer}
+header{position:fixed;inset:0 0 auto 0;z-index:50;display:flex;justify-content:space-between;align-items:center;padding:26px 40px;color:#fff;mix-blend-mode:normal;transition:background .5s,color .5s}
+header.solid{background:rgba(241,238,233,.92);color:var(--ink);backdrop-filter:blur(6px)}
+.logo{font-family:var(--en);font-size:26px;letter-spacing:.22em;font-weight:400}
+.hright{display:flex;align-items:center;gap:28px}
+.hcta{font-size:12px;letter-spacing:.14em;border:1px solid currentColor;padding:9px 18px;border-radius:999px}
+.menu-btn{font-family:var(--en);font-size:14px;letter-spacing:.3em;background:none;border:0;color:inherit;cursor:pointer;display:flex;align-items:center;gap:10px}
+.menu-btn i{display:inline-block;width:26px;height:7px;border-top:1px solid currentColor;border-bottom:1px solid currentColor}
 
-/* buttons */
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;border-radius:999px;font-weight:700;transition:background .2s,color .2s}
-.btn.primary{background:var(--main);color:#fff;height:56px;padding:0 32px;font-size:16px}
-.btn.primary:hover{background:var(--main-d)}
-.btn.secondary{border:1.5px solid var(--main);color:var(--main);height:56px;padding:0 28px;font-size:16px;background:#fff}
-.btn.secondary:hover{background:var(--soft2)}
-.btn.small{height:44px;padding:0 20px;font-size:14px}
-.link{color:var(--main);font-weight:700;text-decoration:underline;text-underline-offset:4px}
-
-/* common */
-section{padding:88px 0}
-.label{font-size:var(--fs-label);font-weight:700;letter-spacing:.12em;color:var(--main)}
-h2{font-size:var(--fs-h2);font-weight:700;line-height:1.5;margin-top:6px;text-wrap:balance}
-h3{font-size:var(--fs-h3);font-weight:700;line-height:1.5}
-.sec-head{margin-bottom:44px;max-width:720px}
-.sec-head.center{text-align:center;margin-left:auto;margin-right:auto}
-.sec-head p{margin-top:14px}
-.note{font-size:var(--fs-note);color:var(--muted)}
-.tag{display:inline-block;background:var(--soft);color:var(--main-d);font-size:var(--fs-label);font-weight:700;padding:3px 10px;border-radius:4px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:12px}
+/* drawer */
+.drawer{position:fixed;top:0;right:0;bottom:0;width:min(420px,86vw);background:var(--greige);color:#fff;z-index:60;transform:translateX(100%);transition:transform .8s cubic-bezier(.7,0,.2,1);padding:110px 56px}
+.drawer.open{transform:none}
+.drawer a{display:block;font-family:var(--en);font-size:28px;letter-spacing:.06em;line-height:2}
+.drawer a small{font-family:var(--ja);font-size:11px;letter-spacing:.14em;margin-left:14px;opacity:.75}
+.drawer .close{position:absolute;top:30px;right:40px;font-family:var(--en);letter-spacing:.3em;background:none;border:0;color:#fff;font-size:14px;cursor:pointer}
 
 /* hero */
-.hero{padding:64px 0 72px;border-bottom:1px solid var(--line)}
-.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
-.hero h1{font-size:var(--fs-hero);font-weight:900;line-height:1.4;margin:14px 0 18px;letter-spacing:.01em}
-.hero h1 em{font-style:normal;color:var(--main)}
-.hero .sub{max-width:34em}
-.scopes{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 28px}
-.cta-row{display:flex;flex-wrap:wrap;gap:12px}
-.assure{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:18px;font-size:var(--fs-note);color:var(--muted)}
-.assure span::before{content:"✓";color:var(--main);font-weight:700;margin-right:6px}
+.hero{position:relative;height:100vh;min-height:620px;overflow:hidden;color:#fff;background:#3a3633}
+.slide{position:absolute;inset:0;background-size:cover;background-position:center;opacity:0;transform:scale(1.08);transition:opacity 2.2s ease,transform 9s linear}
+.slide.on{opacity:1;transform:scale(1)}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(30,27,25,.62),rgba(30,27,25,.25) 60%,rgba(30,27,25,.1))}
+.hero-in{position:absolute;left:0;right:0;bottom:16vh;z-index:2}
+.hero .tag{font-size:12px;letter-spacing:.22em;opacity:.85}
+.hero h1{font-weight:500;font-size:clamp(34px,4.6vw,62px);line-height:1.55;letter-spacing:.08em;margin:18px 0 18px}
+.hero .lead-en{font-family:var(--en);font-style:italic;font-size:clamp(18px,1.8vw,24px);opacity:.9;letter-spacing:.06em}
+.hero .sub{font-size:14px;opacity:.88;margin-top:14px;line-height:2}
+.btn{display:inline-flex;align-items:center;gap:14px;font-size:13px;letter-spacing:.16em;padding:15px 30px;border:1px solid currentColor;border-radius:999px;transition:background .4s,color .4s}
+.btn.fill{background:var(--ink);color:#fff;border-color:var(--ink)}
+.btn.white{background:#fff;color:var(--ink);border-color:#fff}
+.btn:hover{background:var(--ink);color:#fff;border-color:var(--ink)}
+.btn .arr{display:inline-block;width:26px;height:1px;background:currentColor;position:relative;transition:width .4s}
+.btn .arr::after{content:"";position:absolute;right:0;top:-3px;width:7px;height:7px;border-top:1px solid currentColor;border-right:1px solid currentColor;transform:rotate(45deg)}
+.btn:hover .arr{width:38px}
+.hero .ctas{display:flex;gap:14px;margin-top:34px;flex-wrap:wrap}
+.hero .ctas .btn:not(.white){color:#fff}
+.scroll{position:absolute;right:40px;bottom:40px;z-index:2;font-family:var(--en);font-size:12px;letter-spacing:.3em;writing-mode:vertical-rl;display:flex;align-items:center;gap:14px}
+.scroll::after{content:"";width:1px;height:70px;background:linear-gradient(#fff 50%,transparent 50%);background-size:1px 140px;animation:drop 2.4s infinite}
+@keyframes drop{from{background-position:0 -70px}to{background-position:0 70px}}
+.dots{position:absolute;left:40px;bottom:40px;z-index:2;display:flex;gap:10px}
+.dots span{width:28px;height:1px;background:rgba(255,255,255,.4)}
+.dots span.on{background:#fff}
 
-/* worries */
-.worries{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-.worries-more{margin-top:18px;font-size:var(--fs-note);color:var(--muted)}
-.steps{display:grid;grid-template-columns:1fr 32px 1fr 32px 1fr;align-items:stretch}
-.steps .arrow{display:flex;align-items:center;justify-content:center;color:var(--illus);font-size:22px;font-weight:700}
-.stp{padding:26px 24px;display:flex;flex-direction:column;gap:8px}
-.stp .num{width:34px;height:34px;border-radius:50%;background:var(--main);color:#fff;font-weight:900;display:flex;align-items:center;justify-content:center}
-.stp h3{font-size:19px}
-.stp p{font-size:15px}
-.stp .what{margin-top:auto;font-size:var(--fs-label);color:var(--main-d);font-weight:700}
-.worry{padding:22px 20px;display:flex;flex-direction:column;gap:10px}
-.worry ul{list-style:none;display:flex;flex-direction:column;gap:8px;font-size:15px}
-.worry li{padding-left:18px;position:relative;line-height:1.7}
-.worry li::before{content:"";position:absolute;left:2px;top:.75em;width:7px;height:7px;border-radius:50%;background:var(--illus)}
+/* opening loader */
+.loader{position:fixed;inset:0;background:var(--paper);z-index:100;display:flex;align-items:center;justify-content:center;font-family:var(--en);font-size:30px;letter-spacing:.3em;color:var(--sub);transition:opacity 1s .6s,visibility 1s .6s}
+.loaded .loader{opacity:0;visibility:hidden}
 
-/* examples */
-.examples{background:var(--soft2);border-block:1px solid var(--line)}
-.ex-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
-.ex{padding:28px;display:flex;flex-direction:column;gap:16px}
-.ex .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
-.stat{border:1px solid var(--line);border-radius:8px;padding:10px 12px;background:var(--bg)}
-.stat .k{font-size:var(--fs-label);color:var(--muted)}
-.stat .v{font-size:22px;font-weight:700;font-variant-numeric:tabular-nums;white-space:nowrap}
-.stat .v small{font-size:12px;font-weight:500;margin-left:2px}
-.alert{color:var(--alert)}
-.loss{display:flex;justify-content:space-between;align-items:baseline;gap:12px;border-top:1px dashed var(--line);padding-top:14px}
-.loss .v{font-size:28px;font-weight:900;color:var(--alert);white-space:nowrap}
-.formula{font-size:var(--fs-label);color:var(--muted)}
-.ex .so{font-weight:700;color:var(--main-d)}
-.ex-foot{text-align:center;margin-top:28px}
+/* sections */
+section{padding:140px 0}
+.sec-h{display:grid;grid-template-columns:1fr;gap:16px;margin-bottom:64px}
+.sec-h h2{font-family:var(--en);font-weight:300;font-size:clamp(40px,5vw,68px);line-height:1.1;letter-spacing:.02em}
+.sec-h .ja{font-size:17px;letter-spacing:.14em;color:var(--sub)}
+
+/* statement */
+.statement{display:grid;grid-template-columns:1.05fr 1fr;gap:80px;align-items:center}
+.statement h2{font-family:var(--en);font-weight:300;font-size:clamp(44px,5.4vw,76px);line-height:1.08}
+.statement h3{font-weight:500;font-size:22px;letter-spacing:.16em;margin:34px 0 26px}
+.statement p{color:var(--sub);font-size:15px}
+.statement .ph{aspect-ratio:4/5;background:url(/images/photo-hangers-v.jpg) center/cover;filter:grayscale(.2)}
+.par{will-change:transform}
+
+/* marquee */
+.marq{overflow:hidden;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:22px 0;white-space:nowrap}
+.marq div{display:inline-block;font-family:var(--en);font-size:34px;font-weight:300;font-style:italic;color:var(--greige);animation:mq 40s linear infinite;padding-right:40px}
+.marq b{font-weight:300;font-style:normal;margin:0 26px;opacity:.5}
+@keyframes mq{to{transform:translateX(-50%)}}
+
+/* signs */
+.signs{background:var(--paper2)}
+.sign-grid{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line)}
+.sign{border-bottom:1px solid var(--line);border-right:1px solid var(--line);padding:30px 28px;cursor:pointer;display:flex;gap:16px;align-items:flex-start;transition:background .4s}
+.sign:nth-child(3n){border-right:0}
+.sign .n{font-family:var(--en);font-size:22px;color:var(--greige);line-height:1.3}
+.sign .c{width:18px;height:18px;border:1px solid var(--greige);border-radius:50%;margin-top:6px;flex:none;position:relative;transition:background .3s}
+.sign.on{background:#fff}
+.sign.on .c{background:var(--ink);border-color:var(--ink)}
+.sign p{font-size:15px;line-height:1.9}
+.sign-res{display:flex;justify-content:space-between;align-items:center;margin-top:36px;gap:20px;flex-wrap:wrap}
+.sign-res .cnt{font-family:var(--en);font-size:56px;font-weight:300;line-height:1}
+.sign-res .cnt small{font-size:22px;color:var(--sub)}
+
+/* method */
+.method{background:var(--greige);color:#fff}
+.method .label,.method .sec-h .ja{color:rgba(255,255,255,.75)}
+.mgrid{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:start}
+.rings{position:relative;aspect-ratio:1/1;max-width:520px;width:100%;margin:0 auto}
+.rings svg{width:100%;height:100%;overflow:visible}
+.rings circle{fill:none;stroke:rgba(255,255,255,.55);stroke-width:1;transform-origin:260px 520px;transform:scale(0);transition:transform 1.4s cubic-bezier(.2,.7,.2,1),stroke .4s}
+.rings.in circle{transform:scale(1)}
+.rings.in circle:nth-of-type(2){transition-delay:.25s}
+.rings.in circle:nth-of-type(3){transition-delay:.5s}
+.rings.in circle:nth-of-type(4){transition-delay:.75s}
+.rings.in circle:nth-of-type(5){transition-delay:1s}
+.rings text{fill:#fff;font-family:var(--en);font-size:17px;letter-spacing:.08em;opacity:0;transition:opacity 1s}
+.rings text.ja{font-family:var(--ja);font-size:12px;letter-spacing:.12em;opacity:0}
+.rings.in text{opacity:1}
+.rings .dot{fill:#fff;opacity:0;transition:opacity 1s}
+.rings.in .dot{opacity:1}
+.rings circle.hl{stroke:#fff;stroke-width:1.6}
+.acc{border-top:1px solid var(--line-w)}
+.acc-i{border-bottom:1px solid var(--line-w)}
+.acc-h{display:flex;justify-content:space-between;align-items:center;padding:22px 4px;cursor:pointer}
+.acc-h .t{display:flex;align-items:baseline;gap:18px}
+.acc-h .t .en{font-size:26px;font-weight:300}
+.acc-h .t span{font-size:13px;letter-spacing:.14em;opacity:.85}
+.acc-h .pm{width:14px;height:14px;position:relative}
+.acc-h .pm::before,.acc-h .pm::after{content:"";position:absolute;left:0;right:0;top:50%;height:1px;background:#fff;transition:transform .4s}
+.acc-h .pm::after{transform:rotate(90deg)}
+.acc-i.open .pm::after{transform:rotate(0)}
+.acc-b{display:grid;grid-template-rows:0fr;transition:grid-template-rows .6s ease}
+.acc-i.open .acc-b{grid-template-rows:1fr}
+.acc-b > div{overflow:hidden}
+.acc-b .in{padding:0 4px 28px;font-size:14px;line-height:2;color:rgba(255,255,255,.9)}
+.acc-b .gives{margin-top:14px;font-size:12.5px;letter-spacing:.08em;border-top:1px dashed var(--line-w);padding-top:12px}
+.acc-b .gives b{font-family:var(--en);font-weight:400;letter-spacing:.2em;font-size:12px;display:block;opacity:.8}
+.tmp{display:inline-block;font-size:10px;letter-spacing:.1em;border:1px solid currentColor;padding:0 6px;margin-left:8px;opacity:.75;vertical-align:middle;line-height:1.7}
+
+/* numbers */
+.nums{display:grid;grid-template-columns:1fr 1fr;gap:0;border-top:1px solid var(--line)}
+.num{padding:46px 40px 46px 0;border-bottom:1px solid var(--line)}
+.num + .num{padding-left:40px;border-left:1px solid var(--line)}
+.num .k{font-size:14px;letter-spacing:.14em;color:var(--sub)}
+.num .v{font-family:var(--en);font-weight:300;font-size:clamp(56px,6vw,88px);line-height:1.1;margin:10px 0 6px}
+.num .v small{font-size:.32em;margin-left:6px;color:var(--sub)}
+.num p{font-size:14px;color:var(--sub)}
+.note{font-size:12px;color:var(--sub);margin-top:18px}
 
 /* services */
-.svc-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
-.svc{padding:32px;display:flex;flex-direction:column;gap:14px}
-.svc .price{font-size:30px;font-weight:900;font-variant-numeric:tabular-nums}
-.svc .price small{font-size:14px;font-weight:500;color:var(--muted);margin-left:4px}
-.svc ul{list-style:none;display:flex;flex-direction:column;gap:6px;font-size:15px}
-.svc li::before{content:"・";color:var(--main);font-weight:700}
-.svc.feature{border:2px solid var(--main)}
-.policy{margin-top:20px;padding:18px 22px;background:var(--soft);border-radius:10px;display:flex;gap:14px;align-items:flex-start}
-.policy b{color:var(--main-d)}
-.tools-link{margin-top:18px;font-size:var(--fs-note);color:var(--muted)}
+.svc{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.plan{background:#fff;padding:50px 44px;position:relative;overflow:hidden}
+.plan::before{content:"";position:absolute;left:0;top:0;height:2px;width:0;background:var(--ink);transition:width 1.2s ease}
+.plan.in::before{width:100%}
+.plan .for{font-size:12px;letter-spacing:.16em;color:var(--sub)}
+.plan h3{font-weight:500;font-size:24px;letter-spacing:.14em;margin:12px 0 4px}
+.plan .en{font-size:15px;color:var(--greige);font-style:italic}
+.plan ul{list-style:none;margin:26px 0;border-top:1px solid var(--line)}
+.plan li{border-bottom:1px solid var(--line);padding:12px 0;font-size:14px;line-height:1.8}
+.plan .price{font-family:var(--en);font-size:44px;font-weight:300}
+.plan .price small{font-family:var(--ja);font-size:12px;color:var(--sub);margin-left:8px}
+.month{margin-top:40px;display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--line)}
+.month div{padding:24px 22px;border-right:1px solid var(--line);font-size:13.5px;line-height:1.8}
+.month div:last-child{border-right:0}
+.month .en{display:block;font-size:13px;letter-spacing:.2em;color:var(--greige);margin-bottom:6px}
 
 /* flow */
-.flow-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;counter-reset:step}
-.step{padding:22px 20px;position:relative}
-.step .n{font-size:var(--fs-label);font-weight:700;color:var(--main);letter-spacing:.1em}
-.step h3{font-size:17px;margin:4px 0 6px}
-.step p{font-size:var(--fs-note);color:var(--muted)}
-.get{margin-top:28px;display:grid;grid-template-columns:auto 1fr;gap:24px;align-items:center;padding:24px 28px}
-.get ul{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
-.get li{background:var(--soft2);border-radius:8px;padding:12px 14px;font-weight:700;font-size:15px;line-height:1.6}
+.flow{display:grid;grid-template-columns:repeat(4,1fr);gap:0;position:relative}
+.flow::before{content:"";position:absolute;left:0;top:34px;height:1px;width:0;background:var(--ink);transition:width 2s ease}
+.flow.in::before{width:100%}
+.step{padding-right:30px}
+.step .no{font-family:var(--en);font-size:15px;letter-spacing:.2em;color:var(--sub)}
+.step .pt{width:9px;height:9px;border-radius:50%;background:var(--ink);margin:16px 0 22px;position:relative;z-index:1}
+.step h4{font-weight:500;font-size:17px;letter-spacing:.12em;margin-bottom:8px}
+.step p{font-size:13.5px;color:var(--sub);line-height:1.9}
 
-/* profile */
-.profile{display:grid;grid-template-columns:280px 1fr;gap:48px;align-items:start}
-.profile .avatar{border-radius:16px;background:var(--soft2);overflow:hidden}
-.profile .chips{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 18px}
-.profile p+p{margin-top:12px}
+/* about */
+.about{background:var(--paper2)}
+.ab{display:grid;grid-template-columns:1fr 1.1fr;gap:80px;align-items:center}
+.ab .ph{aspect-ratio:5/4;background:url(/images/photo-studio-left.jpg) center/cover}
+.ab blockquote{font-size:24px;line-height:1.9;letter-spacing:.1em;font-weight:500;margin:22px 0 28px}
+.ab p{font-size:14.5px;color:var(--sub)}
+.ab .name{font-family:var(--en);font-size:20px;letter-spacing:.2em;margin-top:22px}
+
+/* journal */
+.jrow{display:flex;gap:28px;overflow-x:auto;padding-bottom:20px;scroll-snap-type:x mandatory}
+.jrow::-webkit-scrollbar{height:2px}.jrow::-webkit-scrollbar-thumb{background:var(--ink)}
+.card{flex:0 0 360px;scroll-snap-align:start}
+.card .im{aspect-ratio:1.91/1;overflow:hidden}
+.card .im img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s ease}
+.card:hover .im img{transform:scale(1.05)}
+.card .m{font-family:var(--en);font-size:13px;letter-spacing:.2em;color:var(--sub);margin:16px 0 6px}
+.card h4{font-weight:500;font-size:15px;line-height:1.8;letter-spacing:.06em}
 
 /* faq */
-.faq{display:grid;grid-template-columns:1fr 1fr;gap:16px}
-.qa{padding:22px 24px}
-.qa h3{font-size:16px;display:flex;gap:10px}
-.qa h3::before{content:"Q";color:var(--main);font-weight:900}
-.qa p{margin-top:8px;font-size:15px;color:var(--ink);padding-left:22px}
+.faq .acc{border-color:var(--line)}
+.faq .acc-i{border-color:var(--line)}
+.faq .acc-h .pm::before,.faq .acc-h .pm::after{background:var(--ink)}
+.faq .acc-h .t{font-size:16px;letter-spacing:.1em}
+.faq .acc-b .in{color:var(--sub)}
 
-/* final cta */
-.final{background:var(--navy);color:#fff;text-align:center;padding:72px 0}
-.final h2{color:#fff}
-.final p{color:#D5DEE2;margin:14px auto 28px;max-width:34em}
-.final .btn.primary{background:#fff;color:var(--navy)}
-.final .assure{justify-content:center;color:#C4CFD4}
-.final .assure span::before{color:#9FC6D4}
+/* contact */
+.contact{position:relative;color:#fff;text-align:center;padding:170px 0;overflow:hidden}
+.contact .bg{position:absolute;inset:-10% 0;background:url(/images/photo-studio.jpg) center/cover}
+.contact::after{content:"";position:absolute;inset:0;background:rgba(40,37,34,.68)}
+.contact .wrap{position:relative;z-index:2}
+.contact h2{font-family:var(--en);font-weight:300;font-size:clamp(52px,7vw,96px);line-height:1}
+.contact p{margin:26px auto 40px;max-width:560px;font-size:15px;opacity:.9}
+.contact .meta{margin-top:26px;font-size:12px;letter-spacing:.2em;opacity:.8}
+footer{background:var(--ink);color:rgba(255,255,255,.75);padding:50px 0;font-size:12px}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+footer .logo{color:#fff;font-size:22px}
 
-footer{padding:40px 0 48px;font-size:var(--fs-note);color:var(--muted)}
-footer .row1{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
-footer .links{display:flex;flex-wrap:wrap;gap:4px 18px;margin:16px 0}
-footer .links a{min-height:44px;display:inline-flex;align-items:center}
-footer .sns{display:flex;gap:8px}
-footer .sns svg{width:16px;height:16px;fill:currentColor}
-footer .sns a{width:44px;height:44px;border:1px solid var(--line);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:700;color:var(--ink)}
+/* reveal */
+.rv{opacity:0;transform:translateY(28px);transition:opacity 1.2s ease,transform 1.2s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+.rv.d1{transition-delay:.15s}.rv.d2{transition-delay:.3s}.rv.d3{transition-delay:.45s}
+.mask{display:block;overflow:hidden}
+.mask > span{display:block;transform:translateY(105%);transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
+.mask.in > span{transform:none}
+.imgrv{position:relative}
+.imgrv::after{content:"";position:absolute;inset:-1px;background:var(--paper);transform-origin:50% 100%;transition:transform 1.6s cubic-bezier(.7,0,.2,1)}
+.about .imgrv::after{background:var(--paper2)}
+.imgrv.in::after{transform:scaleY(0)}
 
-.sticky-cta{display:none}
+/* static mode (for screenshots) */
+.static .rv,.static .mask>span{opacity:1;transform:none;transition:none}
+.static .imgrv::after{display:none}
+.static .loader{display:none}
+.static .rings circle{transform:scale(1);transition:none}
+.static .rings text,.static .rings .dot{opacity:1;transition:none}
+.static .plan::before{width:100%}
+.static .flow::before{width:100%}
+.static .slide{transition:none}
+.static .marq div{animation:none}
 
-/* ---------- smartphone ---------- */
-@media (max-width:760px){
-  :root{--fs-hero:30px;--fs-h2:24px;--fs-h3:18px;--fs-note:13px}
-  .wrap{padding:0 20px}
-  header .wrap{height:60px}
-  nav{display:none}
-  header.open nav{display:flex;flex-direction:column;align-items:stretch;gap:0;position:absolute;top:60px;left:0;right:0;background:var(--bg);border-bottom:1px solid var(--line);padding:8px 20px 20px;font-size:16px}
-  header.open nav a:not(.btn){padding:12px 0;border-bottom:1px solid var(--line)}
-  header.open nav .btn{margin-top:14px;height:52px}
-  .menu-btn{display:block}
-  section{padding:56px 0}
-  .hero{padding:32px 0 48px}
-  .hero-grid{grid-template-columns:1fr;gap:8px}
-  .hero-img{max-width:340px;width:100%;margin:28px auto 0}
-  .cta-row .btn{width:100%}
-  .flow-grid{grid-template-columns:1fr 1fr;gap:10px}
-  .worries{grid-template-columns:1fr;gap:10px}
-  .steps{grid-template-columns:1fr}
-  .steps .arrow{transform:rotate(90deg);height:28px}
-  .stp{padding:20px}
-  .worry{padding:16px 14px}
-  .worry ul{font-size:14px}
-  .ex-grid,.svc-grid,.faq{grid-template-columns:1fr}
-  .ex{padding:20px}
-  .ex .stats{grid-template-columns:1fr 1fr}
-  .ex .stats .stat:nth-child(3){grid-column:1/-1}
-  .svc{padding:24px}
-  .policy{flex-direction:column;gap:6px}
-  .loss{flex-direction:column;gap:2px}
-  .get{grid-template-columns:1fr;padding:20px}
-  .get ul{grid-template-columns:1fr}
-  .profile{grid-template-columns:1fr;gap:20px}
-  .profile .avatar{max-width:180px}
-  .final{padding:56px 0 64px}
-  .final .btn{width:100%}
-  footer{padding-bottom:110px}
-  .sticky-cta{display:block;transform:translateY(110%);transition:transform .25s;position:fixed;left:0;right:0;bottom:0;z-index:30;background:rgba(252,252,251,.96);border-top:1px solid var(--line);padding:10px 16px calc(10px + env(safe-area-inset-bottom))}
-  .sticky-cta .btn{width:100%;height:52px}
-  .sticky-cta.show{transform:none}
-}
-@media (prefers-reduced-motion:reduce){.sticky-cta{transition:none}}
-/* ===== v3 ===== */
-section.soft{background:var(--soft2);border-block:1px solid var(--line)}
-/* hero figure */
-/* checklist */
-.worries-sec{background:var(--soft2);border-block:1px solid var(--line)}
-.checks{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:12px;max-width:860px;margin:0 auto}
-.checks li label{background:#fff;border:1px solid var(--line);border-radius:10px;padding:16px 18px;display:flex;align-items:center;gap:14px;font-weight:500;font-size:16px;cursor:pointer;transition:border-color .15s,background .15s}
-.checks input{position:absolute;opacity:0;width:1px;height:1px}
-.checks input:checked~.box{background:var(--main)}
-.checks li label:has(input:checked){border-color:var(--main);background:var(--soft)}
-.checks input:focus-visible~.box{outline:2px solid var(--main);outline-offset:3px}
-.check-result .cnt{font-size:14px;color:#C4CFD4}
-.check-result .cnt b{color:#fff;font-size:18px}
-.checks .box{flex:none;width:22px;height:22px;border:2px solid var(--main);border-radius:5px;position:relative}
-.checks .box::after{content:"";position:absolute;left:5px;top:1px;width:7px;height:12px;border:solid #fff;border-width:0 3px 3px 0;transform:rotate(45deg);opacity:0}
-.checks input:checked~.box::after{opacity:1}
-.check-result{max-width:860px;margin:22px auto 0;background:var(--navy);color:#fff;border-radius:12px;padding:20px 24px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
-.check-result p{font-size:17px}
-.check-result b{color:#F3B49B;font-size:20px}
-.check-result .btn.primary{background:#fff;color:var(--navy)}
-/* steps with images */
-.stp{padding:0;overflow:hidden;gap:0}
-.stp-img{background:#FBFBFA;border-bottom:1px solid var(--line);aspect-ratio:3/2;display:flex;align-items:center;justify-content:center;overflow:hidden}
-.stp-img img{width:100%;height:100%;object-fit:cover}
-.stp-svg{width:88%;height:auto}
-.stp-body{padding:20px 22px 22px;display:flex;flex-direction:column;gap:8px;flex:1}
-/* numbers (dark) */
-.numbers{background:var(--navy);color:#fff}
-.numbers h2{color:#fff}
-.numbers .sec-head p{color:#C4CFD4}
-.label.light{color:#9FC6D4}
-.ex2{background:#2B3E47;border:1px solid #3A525D;border-radius:14px;padding:28px;display:flex;flex-direction:column;gap:12px}
-.ex2-k{font-size:15px;font-weight:700;color:#F3B49B}
-.ex2-v{font-size:56px;font-weight:900;line-height:1.1;color:#fff;font-variant-numeric:tabular-nums;letter-spacing:-.01em}
-.ex2-v small{font-size:18px;font-weight:700;margin-left:4px;color:#D5DEE2}
-.ex2 h3{font-size:18px;color:#fff;margin-top:6px}
-.ex2 p{color:#D5DEE2;font-size:15px}
-.ex2-stats{display:flex;flex-wrap:wrap;gap:8px}
-.ex2-stats span{background:#22323A;border:1px solid #3A525D;border-radius:6px;padding:4px 10px;font-size:13px;color:#C4CFD4}
-.ex2-stats b{color:#fff;margin-left:4px}
-.ex2-f{font-size:12px;color:#9AAAB2}
-.ex2 .ex2-so{color:#9FC6D4;font-weight:700}
-.numbers-note{margin-top:14px;font-size:13px;color:#9AAAB2}
-/* comparison */
-.cmp-wrap{overflow-x:auto}
-.cmp{width:100%;border-collapse:separate;border-spacing:0;min-width:560px;font-size:15px}
-.cmp th,.cmp td{padding:14px 12px;border-bottom:1px solid var(--line);text-align:center}
-.cmp tbody th{text-align:left;font-weight:500}
-.cmp thead th{font-size:14px;color:var(--muted);font-weight:700;vertical-align:bottom;line-height:1.5}
-.cmp td{font-size:18px;color:var(--ink)}
-.cmp td.x{color:#B5BCC2}
-.cmp td small{display:block;font-size:11px;color:var(--main-d);font-weight:700;line-height:1.4}
-.cmp .me{background:var(--soft);color:var(--main-d);font-weight:900}
-.cmp thead .me{background:var(--main);color:#fff;border-radius:10px 10px 0 0;font-size:15px}
-.cmp tbody tr:last-child .me{border-radius:0 0 10px 10px}
-/* profile quote */
-.quote{font-size:26px;font-weight:900;line-height:1.5;margin:8px 0 4px;color:var(--ink)}
-@media (max-width:760px){
-  .checks{grid-template-columns:1fr}
-  .checks li label{font-size:15px;padding:14px 16px}
-  .check-result{padding:18px}
-  .check-result .btn{width:100%}
-  .ex2{padding:22px}
-  .ex2-v{font-size:44px}
-  .cmp{min-width:0;font-size:12.5px}
-  .cmp th,.cmp td{padding:10px 6px}
-  .cmp td{font-size:15px}
-  .cmp thead th{font-size:12px}
-  .quote{font-size:21px}
+@media (prefers-reduced-motion: reduce){
+  .rv,.mask>span{opacity:1;transform:none;transition:none}
+  .imgrv::after{display:none}
+  .slide{transition:opacity 1s}
+  .marq div{animation:none}
 }
 
-.fit{display:grid;grid-template-columns:1fr 1fr;gap:16px}
-.fit-card{padding:24px 26px}
-.fit-card h3{font-size:18px;margin-bottom:10px}
-.fit-card ul{list-style:none;display:flex;flex-direction:column;gap:8px}
-.fit-card li{padding-left:26px;position:relative}
-.fit-card li::before{content:"×";position:absolute;left:4px;color:var(--muted);font-weight:700}
-.fit-card.good{border:2px solid var(--main)}
-.fit-card.good li::before{content:"✓";color:var(--main)}
-@media (max-width:760px){.fit{grid-template-columns:1fr}.fit-card{padding:20px}}
-/* hero with illustration */
-.hero-illust{background:#fff;padding:88px 0 96px}
-.hero-illust h1{font-size:46px;line-height:1.4;margin:16px 0 22px}
-.hero-illust .sub{font-size:17px;line-height:1.9;max-width:32em}
-.hero-illust .cta-row{margin-top:32px}
-.hero-illust .hero-img{width:100%;height:auto}
-@media (max-width:1100px){.hero-illust h1{font-size:40px}}
-@media (max-width:760px){
-  .hero-illust{padding:36px 0 44px}
-  .hero-illust h1{font-size:28px}
-  .hero-illust h1 .nb{white-space:normal}
-  .hero-illust .sub{font-size:15px}
+@media (max-width:820px){
+  .wrap{padding:0 22px}
+  header{padding:18px 22px}
+  .logo{font-size:21px}
+  .hcta{display:none}
+  section{padding:96px 0}
+  .hero-in{bottom:14vh}
+  .hero h1{font-size:27px;word-break:keep-all}
+  .scroll{right:22px}
+  .dots{left:22px}
+  .statement,.mgrid,.ab{grid-template-columns:1fr;gap:44px}
+  .sign-grid{grid-template-columns:1fr}
+  .sign{border-right:0}
+  .nums,.svc{grid-template-columns:1fr}
+  .num{padding:34px 0}
+  .num + .num{padding-left:0;border-left:0}
+  .plan{padding:40px 26px}
+  .month{grid-template-columns:1fr 1fr}
+  .month div:nth-child(2){border-right:0}
+  .month div:nth-child(-n+2){border-bottom:1px solid var(--line)}
+  .flow{grid-template-columns:1fr;gap:26px}
+  .flow::before{left:4px;top:0;width:1px!important;height:0;transition:height 2s}
+  .flow.in::before,.static .flow::before{height:100%}
+  .step{display:grid;grid-template-columns:9px 1fr;column-gap:22px;padding:0}
+  .step .pt{grid-row:1/4;margin:8px 0 0}
+  .card{flex-basis:78%}
+  .ab blockquote{font-size:19px}
 }
+.loader{animation:ldr 1s ease 1.6s forwards}
+@keyframes ldr{to{opacity:0;visibility:hidden}}
+/* partner / tools */
+.partner{margin-top:40px;border:1px solid var(--line);background:var(--paper);padding:34px 40px;display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}
+.partner h3{font-weight:500;font-size:19px;letter-spacing:.12em;margin:6px 0 6px}
+.partner p{font-size:13.5px;color:var(--sub);line-height:1.9;max-width:640px}
+.tools-line{margin-top:22px;font-size:13px;color:var(--sub)}
+.tools-line a{border-bottom:1px solid currentColor;margin-left:10px;color:var(--ink)}
+.learn{margin-top:60px;border-top:1px solid var(--line);padding-top:34px;display:grid;grid-template-columns:200px 1fr;gap:30px}
+.learn ul{list-style:none}
+.learn li{font-size:15px;padding:8px 0;border-bottom:1px solid var(--line)}
+.learn li::before{content:"—";color:var(--greige);margin-right:14px}
+footer .links{display:flex;flex-wrap:wrap;gap:8px 22px;margin:18px 0}
+footer .links a:hover{color:#fff}
+footer .sns{display:flex;gap:14px;align-items:center}
+footer .sns svg{width:15px;height:15px;fill:currentColor}
+.sticky-cta{position:fixed;left:12px;right:12px;bottom:12px;z-index:40;display:none;transform:translateY(140%);transition:transform .5s}
+.sticky-cta a{display:block;text-align:center;background:var(--ink);color:#fff;padding:15px;border-radius:999px;font-size:14px;letter-spacing:.14em}
+.sticky-cta.show{transform:none}
+@media (max-width:820px){.sticky-cta{display:block}.partner{padding:28px 24px}.learn{grid-template-columns:1fr;gap:10px}}
 </style>
+<noscript><style>.imgrv::after{display:none}.rv,.mask>span{opacity:1!important;transform:none!important}.rings circle{transform:none!important}.rings text,.rings .dot{opacity:1!important}.loader{display:none}.cu{display:none}</style></noscript>
 </head>
 <body>
 <!-- Google Tag Manager (noscript) -->
-<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-NT5VJ7CF"
-height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
-<!-- End Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-NT5VJ7CF" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<div class="loader">FLOWDESK</div>
 
-<header>
-  <div class="wrap">
-    <a class="logo" href="#top">FLOWDESK</a>
-    <nav id="gnav" aria-label="メニュー">
-      <a href="#service">支援内容・料金</a>
-      <a href="#flow">相談の流れ</a>
-      <a href="#profile">運営者</a>
-      <a href="/blog">記事</a>
-      <a class="btn primary small" href="/contact">初回無料相談</a>
-    </nav>
-    <button class="menu-btn" aria-label="メニューを開く" aria-expanded="false" aria-controls="gnav">≡</button>
+<header id="hd">
+  <a href="/" class="logo">FLOWDESK</a>
+  <div class="hright">
+    <a href="/contact" class="hcta">初回無料相談</a>
+    <button class="menu-btn" id="mb">MENU <i></i></button>
   </div>
 </header>
+<nav class="drawer" id="dr">
+  <button class="close" id="mc">CLOSE</button>
+  <a href="#statement">About<small>考え方</small></a>
+  <a href="#method">Method<small>やること</small></a>
+  <a href="#service">Service<small>支援内容と料金</small></a>
+  <a href="#flow">Flow<small>相談の流れ</small></a>
+    <a href="/blog">Journal<small>記事一覧</small></a>
+  <a href="/tools">Tools<small>ツール</small></a>
+  <a href="/partner">Partner<small>紹介パートナー募集</small></a>
+  <a href="/contact">Contact<small>初回無料相談</small></a>
+</nav>
 
-<main id="top">
-  <!-- 最初の画面 -->
-  <section class="hero hero-illust">
-    <div class="wrap hero-grid">
-      <div>
-        <div class="label">中小アパレル・D2C専門 ｜ 利益を残すためのコンサル</div>
-        <h1>その売上、<br><em class="nb">利益は残っていますか？</em></h1>
-        <p class="sub">値引き、広告費、売れ残り、手間。利益が漏れているところを見つけて、残る形に変えます。</p>
-        <div class="cta-row">
-          <a class="btn primary" href="/contact">初回無料相談を申し込む <span aria-hidden="true">→</span></a>
-          <a class="btn secondary" href="#service">支援内容を見る</a>
-        </div>
-        <div class="assure"><span>初回相談は無料（オンライン60分）</span><span>売り込みはしません</span><span>NDA締結可</span></div>
-      </div>
-      <img class="hero-img" src="images/hero-illust.png" alt="畳んだ服と値札、売上グラフを表示したノートパソコン、チェックリストと円マークの虫眼鏡のイラスト" width="744" height="516">
+<!-- 1 HERO -->
+<section class="hero" id="hero" style="padding:0">
+  <div class="slide on" style="background-image:url(/images/photo-studio.jpg)"></div>
+  <div class="slide" style="background-image:url(/images/photo-hangers.jpg)"></div>
+  <div class="slide" style="background-image:url(/images/photo-studio-rack.jpg)"></div>
+  <div class="hero-in"><div class="wrap">
+    <div class="tag rv">中小アパレル・D2C専門 ｜ 利益を残すためのコンサル</div>
+    <h1><span class="mask"><span>その売上、</span></span><span class="mask"><span>利益は残っていますか？</span></span></h1>
+    <div class="lead-en rv d1">Keep the profit, not just the sales.</div>
+    <div class="sub rv d2">値引き、広告費、売れ残り、手間。<br>利益が漏れているところを見つけて、残る形に変えます。</div>
+    <div class="ctas rv d3">
+      <a href="/contact" class="btn white">初回無料相談<span class="arr"></span></a>
+      <a href="#method" class="btn">やることを見る<span class="arr"></span></a>
     </div>
-  </section>
+  </div></div>
+  <div class="dots"><span class="on"></span><span></span><span></span></div>
+  <div class="scroll">SCROLL</div>
+</section>
 
-  <!-- 悩み：チェックリスト -->
-  <section class="worries-sec">
-    <div class="wrap">
-      <div class="sec-head center">
-        <div class="label">チェックしてみてください</div>
-        <h2>利益が漏れているサイン、<br>ありませんか？</h2>
-      </div>
-      <ul class="checks">
-        <li><label><input type="checkbox" class="chk"><span class="box" aria-hidden="true"></span>セールや値引きをしないと売れない</label></li>
-        <li><label><input type="checkbox" class="chk"><span class="box" aria-hidden="true"></span>広告費をかけても、利益が残らない</label></li>
-        <li><label><input type="checkbox" class="chk"><span class="box" aria-hidden="true"></span>売れ残りの在庫が年々増えている</label></li>
-        <li><label><input type="checkbox" class="chk"><span class="box" aria-hidden="true"></span>売れ筋が欠品して、売り逃している</label></li>
-        <li><label><input type="checkbox" class="chk"><span class="box" aria-hidden="true"></span>商品ごとの利益がわからない</label></li>
-        <li><label><input type="checkbox" class="chk"><span class="box" aria-hidden="true"></span>作業に追われ、人件費や残業がかさんでいる</label></li>
-      </ul>
-      <div class="check-result">
-        <p><span class="cnt" aria-live="polite">当てはまった数：<b id="chkN">0</b> / 6</span><br><b>2つ以上</b>なら、利益が漏れている可能性があります。</p>
-        <a class="btn primary small" href="/contact">初回無料相談で確かめる</a>
-      </div>
+<!-- 2 STATEMENT -->
+<section id="statement">
+  <div class="wrap statement">
+    <div>
+      <div class="label rv">About</div>
+      <h2 style="margin-top:26px"><span class="mask"><span>Profit</span></span><span class="mask"><span>is designed.</span></span></h2>
+      <h3 class="rv">利益は、設計できる。</h3>
+      <p class="rv d1">売上があっても、値引きと売れ残りが積み重なると、手元にお金は残りません。</p>
+      <p class="rv d2">FLOWDESKは、在庫・発注・販促・業務をひとつの流れとして見て、どこで利益が漏れているかを数字で見つけ、残る形に変えていきます。</p>
     </div>
-  </section>
-
-  <!-- 進め方 -->
-  <section>
-    <div class="wrap">
-      <div class="sec-head">
-        <div class="label">進め方</div>
-        <h2>利益が漏れている場所から、順に直す</h2>
-        <p>売上を増やす前に、まず手元に残る利益を増やす。金額の大きいところから順に手を打ちます。</p>
-      </div>
-      <div class="steps">
-        <article class="card stp">
-          <div class="stp-img"><img src="images/efficiency.png" alt="散らかった業務が整理された状態のイラスト"></div>
-          <div class="stp-body"><div class="num">1</div><h3>漏れている場所を見つける</h3><p>売上・在庫・広告のデータを整理し、値引き・広告費・在庫・作業のどこで利益が削られているかを探します。</p><div class="what">数字の整理・見える化</div></div>
-        </article>
-        <div class="arrow" aria-hidden="true">→</div>
-        <article class="card stp">
-          <div class="stp-img">
-            <svg viewBox="0 0 300 200" aria-hidden="true" class="stp-svg">
-              <g stroke="var(--ink)" stroke-width="2.2" fill="none" stroke-linecap="round"><path d="M40 170 H270"/><path d="M40 170 V30"/></g>
-              <g stroke="var(--ink)" stroke-width="2.2">
-                <rect x="62" y="60" width="34" height="110" rx="3" fill="var(--soft)"/>
-                <rect x="112" y="140" width="34" height="30" rx="3" fill="#fff"/>
-                <rect x="162" y="90" width="34" height="80" rx="3" fill="var(--soft)"/>
-                <rect x="212" y="120" width="34" height="50" rx="3" fill="#fff"/>
-              </g>
-              <g font-size="13" font-weight="700" text-anchor="middle" font-family="Noto Sans JP, sans-serif">
-                <text x="79" y="190" fill="var(--ink)">値引き</text>
-                <text x="129" y="190" fill="var(--ink)">作業</text>
-                <text x="179" y="190" fill="var(--ink)">在庫</text>
-                <text x="229" y="190" fill="var(--ink)">広告費</text>
-                <text x="79" y="50" fill="var(--alert)">最優先</text>
-              </g>
-              <rect x="54" y="56" width="50" height="118" rx="6" fill="none" stroke="var(--alert)" stroke-width="2.4" stroke-dasharray="5 4"/>
-            </svg>
-          </div>
-          <div class="stp-body"><div class="num">2</div><h3>金額の大きい順に並べる</h3><p>どこを直すと利益がいくら増えるかを試算し、取り組む順番を決めます。</p><div class="what">商品ごとの利益・在庫・発注</div></div>
-        </article>
-        <div class="arrow" aria-hidden="true">→</div>
-        <article class="card stp">
-          <div class="stp-img"><img src="images/sales.png" alt="グラフが伸びていくイラスト"></div>
-          <div class="stp-body"><div class="num">3</div><h3>打つ手を決めて、続ける</h3><p>値引きに頼らない販促、無駄の少ない発注、作業の仕組み化。社内で続けられる形で進めます。</p><div class="what">販促・PR・広告・発注・業務</div></div>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <!-- 数字で見ると -->
-  <section class="numbers">
-    <div class="wrap">
-      <div class="sec-head">
-        <div class="label light">数字で見ると</div>
-        <h2>漏れている利益を、金額にするとこうなります</h2>
-        <p>年商1億円のブランドでの試算例です。</p>
-      </div>
-      <div class="ex-grid">
-        <article class="ex2">
-          <div class="ex2-k">欠品で逃した売上</div>
-          <div class="ex2-v">¥1,800<small>万／年</small></div>
-          <h3>在庫回転も消化率も良いのに、売上が伸びない</h3>
-          <p>数字が良いのは、在庫が足りずに「売り切った」だけかもしれません。</p>
-          <div class="ex2-stats"><span>欠品率 <b>18%</b></span><span>消化率 <b>92%</b></span><span>在庫回転 <b>7.0回</b></span></div>
-          <div class="ex2-f">逃した売上 ≒ 年商 × 欠品率</div>
-          <p class="ex2-so">→ 売れ筋の在庫を厚くし、広告をそこに集中させる</p>
-        </article>
-        <article class="ex2">
-          <div class="ex2-k">値引きで消えた粗利</div>
-          <div class="ex2-v">¥1,350<small>万／年</small></div>
-          <h3>売上は下がっていない。でも、利益と在庫が悪化</h3>
-          <p>定価で売れず、セールで在庫を減らす状態。在庫は年々積み上がります。</p>
-          <div class="ex2-stats"><span>セール比率 <b>45%</b></span><span>消化率 <b>55%</b></span><span>在庫回転 <b>3.0回</b></span></div>
-          <div class="ex2-f">値引きロス ≒ 年商 × セール売上の比率 × 平均値引き率（30%）</div>
-          <p class="ex2-so">→ 発注量と販促の組み立てを見直し、定価で売れる比率を上げる</p>
-        </article>
-      </div>
-      <p class="numbers-note">※ 例はいずれも架空の試算です。</p>
-    </div>
-  </section>
-
-  <!-- 比較 -->
-  <section>
-    <div class="wrap">
-      <div class="sec-head">
-        <div class="label">ほかの相談先との違い</div>
-        <h2>売上ではなく、利益で判断する</h2>
-        <p>広告の相談先は売上を、在庫の相談先は在庫を見ます。FLOWDESKは、販促も在庫も見たうえで「利益が残るか」で判断します。</p>
-      </div>
-      <div class="cmp-wrap">
-        <table class="cmp">
-          <thead><tr><th></th><th>広告代理店</th><th>在庫・業務の<br>コンサル</th><th class="me">FLOWDESK</th></tr></thead>
-          <tbody>
-            <tr><th>利益を軸に判断する</th><td>△</td><td>○</td><td class="me">◎</td></tr>
-            <tr><th>在庫の数字を見る</th><td class="x">—</td><td>◎</td><td class="me">◎</td></tr>
-            <tr><th>販促・PR・広告の提案</th><td>◎</td><td class="x">—</td><td class="me">◎</td></tr>
-            <tr><th>何を・いつ売るかを決める</th><td>△</td><td>△</td><td class="me">◎</td></tr>
-            <tr><th>業務の整理・仕組み化</th><td class="x">—</td><td>◎</td><td class="me">◎</td></tr>
-            <tr><th>アパレル現場の経験</th><td>△</td><td>△</td><td class="me">◎</td></tr>
-          </tbody>
-        </table>
-      </div>
-      <p class="note" style="margin-top:10px">※ 一般的な相談先の傾向です。会社によって異なります。</p>
-    </div>
-  </section>
-
-  <!-- 向いている方 -->
-  <section class="fit-sec" style="padding-top:0">
-    <div class="wrap">
-      <div class="fit">
-        <div class="card fit-card good"><h3>こんな方に向いています</h3><ul><li>売上より、手元に残る利益を増やしたい</li><li>量より質で、無理なく続けたい</li><li>外に頼りきらず、自社で回せる形にしたい</li></ul></div>
-        <div class="card fit-card"><h3>こんな方には向いていません</h3><ul><li>とにかく短期間で売上を伸ばしたい</li><li>売上の規模だけを目標にしている</li></ul></div>
-      </div>
-    </div>
-  </section>
-
-  <!-- 支援内容 -->
-  <section id="service" class="soft">
-    <div class="wrap">
-      <div class="sec-head">
-        <div class="label">支援内容と料金</div>
-        <h2>利益が残る形を、一緒に作る</h2>
-        <p>月1回の振り返りで、数字を見ながら改善を進めます。初回相談のあと、状況に合わせてご提案します。</p>
-      </div>
-      <div class="svc-grid">
-        <article class="card svc feature">
-          <span class="tag">まとめて見直したい方に</span>
-          <h3>総合コンサル</h3>
-          <p>値引き・広告費・在庫・作業をまとめて見て、利益を増やす計画を作り、伴走します。</p>
-          <ul><li>利益が漏れている場所の洗い出し</li><li>値引き・販促の組み立ての見直し</li><li>発注・在庫の持ち方の見直し</li><li>月1回の振り返りと次の打ち手</li></ul>
-          <div class="price">¥100,000〜<small>／月（税別）</small></div>
-        </article>
-        <article class="card svc">
-          <span class="tag">課題がはっきりしている方に</span>
-          <h3>テーマ別コンサル</h3>
-          <p>1つのテーマに絞って、改善策を具体的にご提案します。</p>
-          <ul><li>販促・値引きの設計</li><li>PR・広告・SNSの費用対効果の見直し</li><li>在庫管理・発注・MDの見直し</li><li>業務整理・データの仕組み化</li></ul>
-          <div class="price">¥50,000〜<small>／月（税別）</small></div>
-        </article>
-      </div>
-      <p class="tools-link">自分で進めたい方へ：在庫・商品管理のツールもあります　<a class="link" href="/tools">ツール一覧を見る →</a></p>
-      <!-- 紹介パートナー募集 -->
-      <div style="margin-top:32px;border:1px solid var(--line);border-radius:16px;background:var(--card);padding:26px 28px;display:flex;gap:20px;align-items:center;justify-content:space-between;flex-wrap:wrap">
-        <div style="flex:1;min-width:240px">
-          <div style="font-size:.76rem;letter-spacing:.2em;color:var(--accent);font-weight:600">PARTNER</div>
-          <h3 style="font-size:1.15rem;font-weight:700;margin-top:6px">紹介パートナーを募集しています</h3>
-          <p style="font-size:.9rem;color:var(--muted);margin-top:6px">アパレル・D2Cブランドとお付き合いのある税理士・EC制作会社・OEM工場などの方へ。登録料なし、ご紹介から契約につながった場合に紹介料をお支払いします。</p>
-        </div>
-        <a class="btn ghost" href="/partner">詳しく見る <span aria-hidden="true">→</span></a>
-      </div>
-    </div>
-  </section>
-
-  <!-- 相談の流れ -->
-  <section id="flow">
-    <div class="wrap">
-      <div class="sec-head">
-        <div class="label">初回無料相談の流れ</div>
-        <h2>まずは60分、今の状況をお聞かせください</h2>
-      </div>
-      <div class="flow-grid">
-        <div class="card step"><div class="n">STEP 1</div><h3>申し込み</h3><p>フォームから、ご都合の良い日時を選んでください。</p></div>
-        <div class="card step"><div class="n">STEP 2</div><h3>無料相談（60分）</h3><p>オンラインで、今の数字と悩みをお聞きします。</p></div>
-        <div class="card step"><div class="n">STEP 3</div><h3>ご提案・お見積り</h3><p>必要な場合のみ、支援内容と費用をご提案します。</p></div>
-        <div class="card step"><div class="n">STEP 4</div><h3>ご契約・スタート</h3><p>月1回の振り返りで、改善を進めます。</p></div>
-      </div>
-      <div class="card get">
-        <h3>無料相談で<br>わかること</h3>
-        <ul><li>売上や利益が伸び悩んでいる、<span class="nb">本当の原因</span></li><li>何から手をつけるべきか、その優先順位</li><li>当たり前になっているやり方の、<span class="nb">見直しどころ</span></li></ul>
-      </div>
-    </div>
-  </section>
-
-  <!-- 運営者 -->
-  <section id="profile" class="soft">
-    <div class="wrap profile">
-      <div class="avatar"><img src="images/me.png" alt="運営者・小川の似顔絵"></div>
-      <div>
-        <div class="label">運営者 ｜ 小川</div>
-        <p class="quote">「売上があっても、<br>在庫で会社は傾く。<br>それを、現場で見てきました。」</p>
-        <div class="chips"><span class="tag">アパレルブランド出身</span><span class="tag">マーケティング・在庫・発注・EC</span><span class="tag">チームリーダー・マネージャー経験</span><span class="tag">管理ツールを自作</span></div>
-        <p>アパレルブランドで、PR・広告運用・CRMなどのマーケティングに加え、在庫・発注・ECまで担当してきました。</p>
-        <p>そのブランドは売上がありながらも、在庫対策が後回しになり、売れ残りと値引きで利益が圧迫され、最終的にブランドを続けられなくなりました。売上を追うだけでは、会社は守れない。この経験が、FLOWDESKの原点です。</p>
-        <p>だから売上の数字だけでなく、手元に残る利益を見て判断する。在庫・商品・マーケティングを一つの流れで管理する仕組みも、自分で作ってきました。提案はいつも、理想論ではなく「今日から無理なく続けられること」です。</p>
-      </div>
-    </div>
-  </section>
-
-  <!-- FAQ -->
-  <section>
-    <div class="wrap">
-      <div class="sec-head"><div class="label">よくある質問</div><h2>ご相談の前に</h2></div>
-      <div class="faq">
-        <div class="card qa"><h3>データが整っていなくても相談できますか？</h3><p>できます。売上や在庫のデータがバラバラでも、まずは今ある資料で状況を整理します。</p></div>
-        <div class="card qa"><h3>上司に相談する前でも、申し込めますか？</h3><p>もちろんです。「気になるけど、上司に相談する手間が…」という方も、無料相談を歓迎しています。無料相談のあとで、上司の方にご相談いただいて問題ございません。</p></div>
-        <div class="card qa"><h3>無料相談のあとに、売り込まれませんか？</h3><p>しません。支援が必要ない場合は、そうお伝えします。</p></div>
-        <div class="card qa"><h3>社内のデータを渡すのが不安です。</h3><p>分析の目的にのみ使用し、秘密保持契約（NDA）の締結も可能です。</p></div>
-      </div>
-    </div>
-  </section>
-
-  <!-- 最後のCTA -->
-  <section class="final">
-    <div class="wrap">
-      <h2>利益が残る形を、<br>一緒に考えましょう</h2>
-      <p>「何から手をつければいいかわからない」段階でも大丈夫です。今の数字から、一緒に整理します。<br>無料相談のあとで、上司の方にご相談いただいて問題ございません。</p>
-      <a class="btn primary" href="/contact">初回無料相談を申し込む <span aria-hidden="true">→</span></a>
-      <div class="assure" style="margin-top:18px"><span>オンライン60分</span><span>無料</span><span>売り込みなし</span></div>
-    </div>
-  </section>
-</main>
-
-<footer>
-  <div class="wrap">
-    <div class="row1">
-      <div><b style="color:var(--ink);letter-spacing:.15em">FLOWDESK</b>　中小アパレル・D2Cの利益を残すためのコンサル</div>
-      <div class="sns"><a href="https://note.com/gami_flowdesk" target="_blank" rel="noopener" aria-label="note">note</a><a href="https://x.com/gami_flowdesk" target="_blank" rel="noopener" aria-label="X"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a></div>
-    </div>
-    <div class="links"><a href="#service">支援内容・料金</a><a href="#flow">相談の流れ</a><a href="#profile">運営者</a><a href="/tools">ツール</a><a href="/blog">記事</a><a href="/download">資料ダウンロード</a><a href="/contact">お問い合わせ</a><a href="/partner">紹介パートナー募集</a></div>
-    <div>お問い合わせ：<a href="mailto:info@flowdesk.jp">info@flowdesk.jp</a>　／　© 2026 FLOWDESK</div>
+    <div class="ph imgrv par" data-speed="0.06"></div>
   </div>
-</footer>
+</section>
 
-<div class="sticky-cta"><a class="btn primary" href="/contact">初回無料相談を申し込む</a></div>
+<div class="marq"><div>Visualize<b>—</b>Order<b>—</b>Promote<b>—</b>System<b>—</b>Keep the profit<b>—</b>Visualize<b>—</b>Order<b>—</b>Promote<b>—</b>System<b>—</b>Keep the profit<b>—</b></div></div>
+
+<!-- 3 SIGNS -->
+<section class="signs" id="signs">
+  <div class="wrap">
+    <div class="sec-h"><div class="label rv">Check</div><h2 class="rv">Signs</h2><div class="ja rv">利益が漏れているサイン、ありませんか？</div></div>
+    <div class="sign-grid">
+      <div class="sign rv"><span class="c"></span><p>セールや値引きをしないと売れない</p></div>
+      <div class="sign rv d1"><span class="c"></span><p>広告費をかけても、利益が残らない</p></div>
+      <div class="sign rv d2"><span class="c"></span><p>売れ残りの在庫が年々増えている</p></div>
+      <div class="sign rv"><span class="c"></span><p>売れ筋が欠品して、売り逃している</p></div>
+      <div class="sign rv d1"><span class="c"></span><p>商品ごとの利益がわからない</p></div>
+      <div class="sign rv d2"><span class="c"></span><p>作業に追われ、人件費や残業がかさんでいる</p></div>
+    </div>
+    <div class="sign-res rv">
+      <div><div class="cnt" id="cnt">0<small> / 6</small></div><div style="font-size:13px;color:var(--sub);margin-top:8px">2つ以上なら、利益が漏れている可能性があります。</div></div>
+      <a href="/contact" class="btn">無料相談で確かめる<span class="arr"></span></a>
+    </div>
+  </div>
+</section>
+
+<!-- 4 METHOD -->
+<section class="method" id="method">
+  <div class="wrap">
+    <div class="sec-h"><div class="label rv" style="color:rgba(255,255,255,.75)">Method</div><h2 class="rv">From profit, outward.</h2><div class="ja rv">利益を中心に、4つの順番で整えます</div></div>
+    <div class="mgrid">
+      <div class="rings" id="rings">
+        <svg viewBox="0 0 520 540">
+          <circle cx="260" cy="465" r="55"/>
+          <circle cx="260" cy="415" r="105"/>
+          <circle cx="260" cy="365" r="155"/>
+          <circle cx="260" cy="315" r="205"/>
+          <circle cx="260" cy="265" r="255"/>
+          <text x="260" y="462" text-anchor="middle">Profit</text>
+          <text class="ja" x="260" y="484" text-anchor="middle">利益</text>
+          <circle class="dot" cx="327" cy="335" r="3.5" style="transform:none"/><text x="339" y="340">Visualize</text>
+          <circle class="dot" cx="360" cy="246" r="3.5" style="transform:none"/><text x="372" y="251">Order</text>
+          <circle class="dot" cx="392" cy="158" r="3.5" style="transform:none"/><text x="404" y="163">Promote</text>
+          <circle class="dot" cx="424" cy="70" r="3.5" style="transform:none"/><text x="436" y="75">System</text>
+        </svg>
+      </div>
+      <div>
+        <div class="acc" id="macc">
+          <div class="acc-i open" data-ring="0">
+            <div class="acc-h"><div class="t"><span class="en">Visualize</span><span>利益の見える化</span></div><i class="pm"></i></div>
+            <div class="acc-b"><div><div class="in">売上・在庫・広告のデータを整理し、値引き・広告費・在庫・作業のどこで利益が削られているかを金額にします。
+              <div class="gives"><b>DELIVERABLES</b>商品別の利益表／値引き・欠品・持ち越し在庫の損失レポート</div></div></div></div>
+          </div>
+          <div class="acc-i" data-ring="1">
+            <div class="acc-h"><div class="t"><span class="en">Order</span><span>発注・在庫</span></div><i class="pm"></i></div>
+            <div class="acc-b"><div><div class="in">攻めの商品・守りの商品に分け、発注数量と持ち越し在庫の出口を決めます。
+              <div class="gives"><b>DELIVERABLES</b>発注数量の計画表／持ち越し在庫の消化プラン</div></div></div></div>
+          </div>
+          <div class="acc-i" data-ring="2">
+            <div class="acc-h"><div class="t"><span class="en">Promote</span><span>販促・商品企画</span></div><i class="pm"></i></div>
+            <div class="acc-b"><div><div class="in">いつ・どの商品で・何の施策を打つかを先に決め、値引きに頼らない売り方を組み立てます。
+              <div class="gives"><b>DELIVERABLES</b>販促カレンダー／セール計画（時期・品番・値引き率）</div></div></div></div>
+          </div>
+          <div class="acc-i" data-ring="3">
+            <div class="acc-h"><div class="t"><span class="en">System</span><span>仕組み化</span></div><i class="pm"></i></div>
+            <div class="acc-b"><div><div class="in">社内で続けられるよう、管理の方法と業務の流れを整えます。
+              <div class="gives"><b>DELIVERABLES</b>在庫・発注の管理シート／業務の流れの整理</div></div></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 5 NUMBERS -->
+<section id="numbers">
+  <div class="wrap">
+    <div class="sec-h"><div class="label rv">Numbers</div><h2 class="rv">In numbers.</h2><div class="ja rv">漏れている利益を、金額にするとこうなります</div></div>
+    <div class="nums">
+      <div class="num rv"><div class="k">欠品で逃した売上</div><div class="v"><span class="cu" data-to="1800">0</span><small>万円／年</small></div><p>逃した売上 ≒ 年商 × 欠品率（18%）</p></div>
+      <div class="num rv d1"><div class="k">値引きで消えた粗利</div><div class="v"><span class="cu" data-to="1350">0</span><small>万円／年</small></div><p>値引きロス ≒ 年商 × セール比率（45%）× 平均値引き率（30%）</p></div>
+    </div>
+    <div class="note">※ 年商1億円のブランドでの架空の試算例です。</div>
+  </div>
+</section>
+
+<!-- 6 SERVICE -->
+<section id="service" style="background:var(--paper2)">
+  <div class="wrap">
+    <div class="sec-h"><div class="label rv">Service</div><h2 class="rv">Service &amp; Price</h2><div class="ja rv">支援内容と料金</div></div>
+    <div class="svc">
+      <div class="plan rv"><div class="for">まとめて見直したい方に</div><h3>総合コンサル</h3><div class="en">Total</div>
+        <ul><li>利益の見える化（商品別の利益表・損失レポート）</li><li>発注数量の計画と、持ち越し在庫の消化プラン</li><li>販促カレンダーとセール計画</li><li>月1回の定例と、次の月の打ち手</li></ul>
+        <div class="price">¥100,000<span style="font-family:var(--ja);font-size:.5em">〜</span><small>／月（税別）</small></div></div>
+      <div class="plan rv d1"><div class="for">課題がはっきりしている方に</div><h3>テーマ別コンサル</h3><div class="en">Theme</div>
+        <ul><li>販促・値引きの設計</li><li>PR・広告・SNSの費用対効果の見直し</li><li>在庫管理・発注・MDの見直し</li><li>業務整理・データの仕組み化</li></ul>
+        <div class="price">¥50,000<span style="font-family:var(--ja);font-size:.5em">〜</span><small>／月（税別）</small></div></div>
+    </div>
+    <div class="month rv">
+      <div><span class="en">01 Data</span>売上・在庫データをお預かり</div>
+      <div><span class="en">02 Report</span>数字を整理してレポートに</div>
+      <div><span class="en">03 Meeting</span>月1回の定例（オンライン）</div>
+      <div><span class="en">04 Next</span>次の月の打ち手を決める</div>
+    </div>
+    <p class="tools-line rv">自分で進めたい方へ：在庫・商品管理のツールもあります<a href="/tools">ツール一覧を見る →</a></p>
+    <!-- 紹介パートナー募集 -->
+    <div class="partner rv">
+      <div><div class="label">Partner</div><h3>紹介パートナーを募集しています</h3>
+      <p>アパレル・D2Cブランドとお付き合いのある税理士・EC制作会社・OEM工場などの方へ。登録料なし、ご紹介から契約につながった場合に紹介料をお支払いします。</p></div>
+      <a class="btn" href="/partner">詳しく見る<span class="arr"></span></a>
+    </div>
+  </div>
+</section>
+
+<!-- 7 FLOW -->
+<section id="flow">
+  <div class="wrap">
+    <div class="sec-h"><div class="label rv">Flow</div><h2 class="rv">How to start</h2><div class="ja rv">初回無料相談の流れ</div></div>
+    <div class="flow" id="flw">
+      <div class="step"><div class="no">STEP 01</div><i class="pt"></i><h4>申し込み</h4><p>フォームから、ご都合の良い日時を選んでください。</p></div>
+      <div class="step"><div class="no">STEP 02</div><i class="pt"></i><h4>無料相談（60分）</h4><p>オンラインで、今の数字と悩みをお聞きします。</p></div>
+      <div class="step"><div class="no">STEP 03</div><i class="pt"></i><h4>ご提案・お見積り</h4><p>必要な場合のみ、支援内容と費用をご提案します。</p></div>
+      <div class="step"><div class="no">STEP 04</div><i class="pt"></i><h4>ご契約・スタート</h4><p>月1回の定例で、改善を進めます。</p></div>
+    </div>
+    <div class="learn rv">
+      <div class="label">You'll know</div>
+      <ul><li>売上や利益が伸び悩んでいる、本当の原因</li><li>何から手をつけるべきか、その優先順位</li><li>当たり前になっているやり方の、見直しどころ</li></ul>
+    </div>
+  </div>
+</section>
+
+<!-- 8 ABOUT -->
+<section class="about" id="about">
+  <div class="wrap ab">
+    <div class="ph imgrv"></div>
+    <div>
+      <div class="label rv">Profile</div>
+      <blockquote class="rv">売上があっても、<br>在庫で会社は傾く。<br>それを、現場で見てきました。</blockquote>
+      <p class="rv d1">アパレルブランドで、PR・広告運用・CRMなどのマーケティングに加え、在庫・発注・ECまで担当。売上を追うだけでは会社は守れない――その経験から、手元に残る利益を見て判断する支援をしています。</p>
+      <div class="name rv d2">OGAWA <span style="font-family:var(--ja);font-size:13px;letter-spacing:.16em">｜ 小川</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- 9 JOURNAL -->
+<section id="journal">
+  <div class="wrap">
+    <div class="sec-h" style="grid-template-columns:1fr auto;align-items:end"><div><div class="label rv">Journal</div><h2 class="rv" style="margin-top:16px">Journal</h2><div class="ja rv" style="margin-top:10px">記事</div></div><a href="/blog" class="btn rv">一覧を見る<span class="arr"></span></a></div>
+    <div class="jrow">
+      <a class="card rv" href="/blog/20261216"><div class="im"><img src="/images/article-20261216.jpg" alt="" loading="lazy"></div><div class="m">2026.12.16 — PLANNING</div><h4>「作ってから売り方を考える」をやめる。販促とつなげるアパレルの商品企画</h4></a>
+      <a class="card rv d1" href="/blog/20261209"><div class="im"><img src="/images/article-20261209.jpg" alt="" loading="lazy"></div><div class="m">2026.12.09 — CARRY-OVER</div><h4>アパレルでよくある「持ち越し在庫」の悪循環。</h4></a>
+      <a class="card rv d2" href="/blog/apparel-markdown-loss"><div class="im"><img src="/images/article-apparel-markdown-loss.jpg" alt="" loading="lazy"></div><div class="m">2026.06.25 — MARGIN</div><h4>「値引き＝漏れた利益」。セールの本当のコストを、数字で見る</h4></a>
+      <a class="card rv d3" href="/blog/apparel-stockout-loss"><div class="im"><img src="/images/article-apparel-stockout-loss.jpg" alt="" loading="lazy"></div><div class="m">2026.06.25 — INVENTORY</div><h4>「欠品＝逃した売上」は、いくらなのか。</h4></a>
+    </div>
+  </div>
+</section>
+
+<!-- 10 FAQ -->
+<section class="faq" id="faq" style="padding-top:40px">
+  <div class="wrap" style="max-width:880px">
+    <div class="sec-h"><div class="label rv">FAQ</div><h2 class="rv">Questions</h2><div class="ja rv">よくある質問</div></div>
+    <div class="acc">
+      <div class="acc-i open"><div class="acc-h"><div class="t">データが整っていなくても相談できますか？</div><i class="pm"></i></div><div class="acc-b"><div><div class="in">できます。売上や在庫のデータがバラバラでも、まずは今ある資料で状況を整理します。</div></div></div></div>
+      <div class="acc-i"><div class="acc-h"><div class="t">上司に相談する前でも、申し込めますか？</div><i class="pm"></i></div><div class="acc-b"><div><div class="in">もちろんです。無料相談のあとで、上司の方にご相談いただいて問題ございません。</div></div></div></div>
+      <div class="acc-i"><div class="acc-h"><div class="t">無料相談のあとに、売り込まれませんか？</div><i class="pm"></i></div><div class="acc-b"><div><div class="in">しません。支援が必要ない場合は、そうお伝えします。</div></div></div></div>
+      <div class="acc-i"><div class="acc-h"><div class="t">社内のデータを渡すのが不安です。</div><i class="pm"></i></div><div class="acc-b"><div><div class="in">分析の目的にのみ使用し、秘密保持契約（NDA）の締結も可能です。</div></div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- 11 CONTACT -->
+<section class="contact" id="contact">
+  <div class="bg par" data-speed="0.12"></div>
+  <div class="wrap">
+    <div class="label rv" style="color:rgba(255,255,255,.8)">Contact</div>
+    <h2 class="rv" style="margin-top:20px">Let's talk.</h2>
+    <p class="rv d1">「何から手をつければいいかわからない」段階でも大丈夫です。<br>今の数字から、一緒に整理します。</p>
+    <a href="/contact" class="btn white rv d2">初回無料相談を申し込む<span class="arr"></span></a>
+    <div class="meta rv d3">ONLINE 60 MIN ／ 無料 ／ 売り込みなし</div>
+  </div>
+</section>
+<footer><div class="wrap" style="display:block">
+  <div style="display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap"><div class="logo">FLOWDESK</div>
+  <div class="sns"><a href="https://note.com/gami_flowdesk" target="_blank" rel="noopener" aria-label="note">note</a><a href="https://x.com/gami_flowdesk" target="_blank" rel="noopener" aria-label="X"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a></div></div>
+  <div class="links"><a href="#service">支援内容・料金</a><a href="#flow">相談の流れ</a><a href="#about">運営者</a><a href="/tools">ツール</a><a href="/blog">記事</a><a href="/download">資料ダウンロード</a><a href="/contact">お問い合わせ</a><a href="/partner">紹介パートナー募集</a></div>
+  <div>お問い合わせ：<a href="mailto:info@flowdesk.jp">info@flowdesk.jp</a>　／　© 2026 FLOWDESK ／ 中小アパレル・D2Cの利益を残すためのコンサル</div>
+</div></footer>
+<div class="sticky-cta" id="stk"><a href="/contact">初回無料相談を申し込む</a></div>
+
 <script>
-// チェックリストの数を数える
-const chks=document.querySelectorAll('.chk'),chkN=document.getElementById('chkN');
-chks.forEach(c=>c.addEventListener('change',()=>{chkN.textContent=[...chks].filter(x=>x.checked).length;}));
-// スマホ：最初の画面のボタンが見えなくなったら、画面下の相談ボタンを出す
-const bar=document.querySelector('.sticky-cta'), heroCta=document.querySelector('.hero .cta-row');
-if('IntersectionObserver' in window){new IntersectionObserver(([e])=>bar.classList.toggle('show',!e.isIntersecting&&e.boundingClientRect.top<0)).observe(heroCta);}
-else{bar.classList.add('show');}
-// スマホ：メニューの開閉
-const hd=document.querySelector('header'), mb=document.querySelector('.menu-btn');
-mb.addEventListener('click',()=>{const o=hd.classList.toggle('open');mb.setAttribute('aria-expanded',o);mb.setAttribute('aria-label',o?'メニューを閉じる':'メニューを開く');mb.textContent=o?'×':'≡';});
-document.querySelectorAll('#gnav a').forEach(a=>a.addEventListener('click',()=>{hd.classList.remove('open');mb.setAttribute('aria-expanded','false');mb.textContent='≡';}));
+const S = new URLSearchParams(location.search).has('static');
+if (S) document.documentElement.classList.add('static');
+window.addEventListener('load',()=>document.documentElement.classList.add('loaded'));
+// sticky CTA (phone)
+const stk=document.getElementById('stk');addEventListener('scroll',()=>stk.classList.toggle('show',scrollY>innerHeight*.9&&scrollY<document.body.scrollHeight-innerHeight*1.6),{passive:true});
+// header color
+const hd=document.getElementById('hd');
+const onScroll=()=>{hd.classList.toggle('solid',scrollY>innerHeight*.8);
+  if(!S&&innerWidth>820)document.querySelectorAll('.par').forEach(el=>{const r=el.getBoundingClientRect();const s=+el.dataset.speed||.08;el.style.transform=`translateY(${(r.top-innerHeight/2)*-s}px)`});};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+// drawer
+const dr=document.getElementById('dr');
+document.getElementById('mb').onclick=()=>dr.classList.add('open');
+document.getElementById('mc').onclick=()=>dr.classList.remove('open');
+dr.querySelectorAll('a').forEach(a=>a.onclick=()=>dr.classList.remove('open'));
+// hero slides
+const sl=[...document.querySelectorAll('.slide')],dt=[...document.querySelectorAll('.dots span')];let si=0;
+if(!S) setInterval(()=>{sl[si].classList.remove('on');dt[si].classList.remove('on');si=(si+1)%sl.length;sl[si].classList.add('on');dt[si].classList.add('on')},6000);
+// reveal
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');
+  if(e.target.classList.contains('num'))e.target.querySelectorAll('.cu').forEach(countUp);io.unobserve(e.target)}}),{threshold:.18});
+document.querySelectorAll('.rv,.mask,.imgrv,.rings,.plan,.flow').forEach(el=>{ if(S){el.classList.add('in')} else io.observe(el)});
+function countUp(el){const to=+el.dataset.to,t0=performance.now(),d=1600;
+  const f=t=>{const p=Math.min(1,(t-t0)/d),v=Math.round(to*(1-Math.pow(1-p,3)));el.textContent=v.toLocaleString();if(p<1)requestAnimationFrame(f)};requestAnimationFrame(f)}
+if(S) document.querySelectorAll('.cu').forEach(el=>el.textContent=(+el.dataset.to).toLocaleString());
+// accordions + ring highlight
+const rings=[...document.querySelectorAll('#rings circle')].slice(1,5);
+function hl(i){rings.forEach((c,k)=>c.classList.toggle('hl',k===i))}
+document.querySelectorAll('.acc').forEach(acc=>acc.querySelectorAll('.acc-h').forEach(h=>h.onclick=()=>{
+  const it=h.parentElement,was=it.classList.contains('open');acc.querySelectorAll('.acc-i').forEach(x=>x.classList.remove('open'));
+  if(!was){it.classList.add('open'); if(it.dataset.ring) hl(+it.dataset.ring)}}));
+hl(0);
+// signs
+const cnt=document.getElementById('cnt');
+document.querySelectorAll('.sign').forEach(s=>s.onclick=()=>{s.classList.toggle('on');cnt.firstChild.nodeValue=document.querySelectorAll('.sign.on').length});
 </script>
 </body>
 </html>
