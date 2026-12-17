@@ -198,6 +198,18 @@ section{padding:140px 0}
 .plan .lead{font-size:14px;line-height:1.9;margin:22px 0 0}
 .plan .scope{font-size:11px;letter-spacing:.2em;color:var(--sub);margin:22px 0 0}
 .plan ul{list-style:none;margin:10px 0 26px;border-top:1px solid var(--line)}
+.cases{margin:70px 0 0}
+.cases-h h3{font-weight:500;font-size:22px;letter-spacing:.14em;margin:10px 0 26px}
+.case-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.case{background:#fff;padding:38px 40px}
+.case-tag{font-size:12px;letter-spacing:.16em;color:var(--sub);display:flex;gap:10px;align-items:center}
+.case-tag span{font-family:var(--en);font-size:15px;border:1px solid var(--line);padding:0 10px;letter-spacing:.1em}
+.case-k{font-size:11px;letter-spacing:.2em;color:var(--greige);margin:20px 0 4px}
+.case-q{font-size:17px;line-height:1.8;font-weight:500}
+.case-how{font-size:13px;color:var(--sub);margin:16px 0 0;padding:0 0 12px;border-bottom:1px solid var(--line)}
+.case ul{list-style:none}
+.case li{padding:11px 0;border-bottom:1px solid var(--line);font-size:13.5px;line-height:1.8}
+.case li b{display:block;font-weight:500;font-size:14px}
 .svc-note{font-size:13px;color:var(--sub);margin:22px 0 0;line-height:1.9}
 .plan li{border-bottom:1px solid var(--line);padding:12px 0;font-size:14px;line-height:1.8}
 .plan .price{font-family:var(--en);font-size:44px;font-weight:300}
@@ -299,7 +311,9 @@ footer .logo{color:#fff;font-size:22px}
   .statement,.mgrid,.ab{grid-template-columns:1fr;gap:44px}
   .sign-grid{grid-template-columns:1fr}
   .sign{border-right:0}
-  .nums,.svc{grid-template-columns:1fr}
+  .nums,.svc,.case-grid{grid-template-columns:1fr}
+  .case{padding:30px 24px}
+  .cases{margin:50px 0 0}
   .num{padding:34px 0}
   .num + .num{padding-left:0;border-left:0}
   .plan{padding:40px 26px}
@@ -486,6 +500,28 @@ footer .sns svg{width:15px;height:15px;fill:currentColor}
         <div class="price">¥50,000<span style="font-family:var(--ja);font-size:.5em">〜</span><small>／月（税別）</small></div></div>
     </div>
     <p class="svc-note rv">※ 上記は一例です。ここにないお悩みも、まずは初回無料相談でお聞かせください。内容に合わせて進め方をご提案します。</p>
+    <div class="cases">
+      <div class="cases-h rv"><div class="label">Case</div><h3>支援の例</h3></div>
+      <div class="case-grid">
+        <div class="case rv"><div class="case-tag">総合コンサル<span>例1</span></div>
+          <div class="case-k">お悩み</div><p class="case-q">「うまくいっている気がするけれど、どこかで利益が漏れていないか確認したい」</p>
+          <div class="case-how">費用・施策・在庫をまとめて確認</div>
+          <ul><li><b>広告宣伝費の見直し</b>費用の使い方を見直し</li><li><b>ランニングコストの見直し</b>ツールをAIに置き換えて、手数料を削減</li><li><b>事務作業時間の見直し</b>業務に占める事務作業の割合を6割→4割に削減</li><li><b>そのほか</b>在庫のリストアップ、毎月の分析・考察のサポート</li></ul></div>
+        <div class="case rv d1"><div class="case-tag">総合コンサル<span>例2</span></div>
+          <div class="case-k">お悩み</div><p class="case-q">「売上は伸びているのに、手元にお金が残らない」</p>
+          <div class="case-how">商品別の利益と、在庫・値引き・経費をまとめて確認</div>
+          <ul><li><b>商品別の利益の見える化</b>売れているのに利益が少ない商品を洗い出し</li><li><b>発注の見直し</b>売れ筋とそれ以外で、発注数量の決め方を分ける</li><li><b>値引き・セールの見直し</b>セールの時期と値引き率を、事前に計画</li><li><b>そのほか</b>持ち越し在庫の消化プラン、毎月の定例での振り返り</li></ul></div>
+        <div class="case rv"><div class="case-tag">テーマ別コンサル<span>例1</span></div>
+          <div class="case-k">お悩み</div><p class="case-q">「毎シーズン在庫が残り、セールで売り切るのが当たり前になっている」</p>
+          <div class="case-how">テーマ：発注・在庫管理</div>
+          <ul><li><b>持ち越し在庫の整理</b>何年目の在庫か、トレンドかベーシックかで分類</li><li><b>発注数量の決め方</b>商品ごとに、予測の何割を発注するかをルール化</li><li><b>消化プランの作成</b>売る場所と時期を分けて計画</li></ul></div>
+        <div class="case rv d1"><div class="case-tag">テーマ別コンサル<span>例2</span></div>
+          <div class="case-k">お悩み</div><p class="case-q">「広告やSNSにお金と時間をかけているのに、効果がわからない」</p>
+          <div class="case-how">テーマ：PR・広告・SNSの費用対効果</div>
+          <ul><li><b>施策の整理</b>施策ごとの費用と売上を整理</li><li><b>判断基準づくり</b>続ける施策・やめる施策の判断基準をつくる</li><li><b>販促カレンダー</b>商品企画と時期をそろえた販促カレンダーの作成</li></ul></div>
+      </div>
+      <p class="svc-note rv">※ 支援内容のイメージです。実際の進め方は、お悩みに合わせてご提案します。</p>
+    </div>
     <div class="month rv">
       <div><span class="en">01 Data</span>売上・在庫データをお預かり</div>
       <div><span class="en">02 Report</span>数字を整理してレポートに</div>
