@@ -188,13 +188,17 @@ section{padding:140px 0}
 
 /* services */
 .svc{display:grid;grid-template-columns:1fr 1fr;gap:28px}
-.plan{background:#fff;padding:50px 44px;position:relative;overflow:hidden}
+.plan{background:#fff;padding:50px 44px;position:relative;overflow:hidden;display:flex;flex-direction:column}
+.plan .price{margin-top:auto}
 .plan::before{content:"";position:absolute;left:0;top:0;height:2px;width:0;background:var(--ink);transition:width 1.2s ease}
 .plan.in::before{width:100%}
 .plan .for{font-size:12px;letter-spacing:.16em;color:var(--sub)}
 .plan h3{font-weight:500;font-size:24px;letter-spacing:.14em;margin:12px 0 4px}
 .plan .en{font-size:15px;color:var(--greige);font-style:italic}
-.plan ul{list-style:none;margin:26px 0;border-top:1px solid var(--line)}
+.plan .lead{font-size:14px;line-height:1.9;margin:22px 0 0}
+.plan .scope{font-size:11px;letter-spacing:.2em;color:var(--sub);margin:22px 0 0}
+.plan ul{list-style:none;margin:10px 0 26px;border-top:1px solid var(--line)}
+.svc-note{font-size:13px;color:var(--sub);margin:22px 0 0;line-height:1.9}
 .plan li{border-bottom:1px solid var(--line);padding:12px 0;font-size:14px;line-height:1.8}
 .plan .price{font-family:var(--en);font-size:44px;font-weight:300}
 .plan .price small{font-family:var(--ja);font-size:12px;color:var(--sub);margin-left:8px}
@@ -471,12 +475,17 @@ footer .sns svg{width:15px;height:15px;fill:currentColor}
     <div class="sec-h"><div class="label rv">Service</div><h2 class="rv">Service &amp; Price</h2><div class="ja rv">支援内容と料金</div></div>
     <div class="svc">
       <div class="plan rv"><div class="for">まとめて見直したい方に</div><h3>総合コンサル</h3><div class="en">Total</div>
-        <ul><li>利益の見える化（商品別の利益表・損失レポート）</li><li>発注数量の計画と、持ち越し在庫の消化プラン</li><li>販促カレンダーとセール計画</li><li>月1回の定例と、次の月の打ち手</li></ul>
+        <p class="lead">利益に関わることを、分野をまたいでまとめて見直します。</p>
+        <div class="scope">対応する分野の例</div>
+        <ul><li>利益・コストの見える化（在庫・人件費・広告宣伝費・システム使用料など）</li><li>発注・在庫管理・MD</li><li>販促・PR・広告・SNS</li><li>商品企画</li><li>業務整理・データの仕組み化</li></ul>
         <div class="price">¥100,000<span style="font-family:var(--ja);font-size:.5em">〜</span><small>／月（税別）</small></div></div>
       <div class="plan rv d1"><div class="for">課題がはっきりしている方に</div><h3>テーマ別コンサル</h3><div class="en">Theme</div>
-        <ul><li>販促・値引きの設計</li><li>PR・広告・SNSの費用対効果の見直し</li><li>在庫管理・発注・MDの見直し</li><li>業務整理・データの仕組み化</li></ul>
+        <p class="lead">いま一番気になるテーマにしぼって、集中して取り組みます。</p>
+        <div class="scope">テーマの例</div>
+        <ul><li>コストの見直し（人件費・広告宣伝費・システム使用料など）</li><li>発注・在庫管理・MD</li><li>販促・値引き・セールの設計</li><li>PR・広告・SNSの費用対効果</li><li>業務整理・データの仕組み化</li></ul>
         <div class="price">¥50,000<span style="font-family:var(--ja);font-size:.5em">〜</span><small>／月（税別）</small></div></div>
     </div>
+    <p class="svc-note rv">※ 上記は一例です。ここにないお悩みも、まずは初回無料相談でお聞かせください。内容に合わせて進め方をご提案します。</p>
     <div class="month rv">
       <div><span class="en">01 Data</span>売上・在庫データをお預かり</div>
       <div><span class="en">02 Report</span>数字を整理してレポートに</div>
