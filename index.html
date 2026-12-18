@@ -205,15 +205,16 @@ section{padding:140px 0}
 .plan .case{padding:14px 0 0}
 .plan .case+.case{margin-top:18px}
 .plan .case:last-of-type{margin-bottom:36px}
-.plan .case ul{margin:0;border-top:0}
+.plan .case ul{margin:12px 0 0;border-top:0;display:grid;grid-template-columns:1fr 1fr;gap:8px}
 .case-tag{font-size:12px;letter-spacing:.16em;color:var(--sub);display:flex;gap:10px;align-items:center}
 .case-tag span{font-family:var(--ja);font-size:11px;border:1px solid var(--line);padding:0 10px;letter-spacing:.1em}
 .case-k{font-size:10px;letter-spacing:.2em;color:var(--greige);margin:10px 0 2px}
 .case-q{font-size:14px;line-height:1.7;font-weight:500}
-.case-how{font-size:12px;color:var(--sub);margin:8px 0 0;padding:0 0 8px;border-bottom:1px solid var(--line)}
+.case-how{font-size:12px;color:var(--sub);margin:6px 0 0}
 .case ul{list-style:none}
-.case li{padding:6px 0;border-bottom:1px solid var(--line);font-size:12px;line-height:1.7;color:var(--sub);letter-spacing:.02em}
-.case li b{font-weight:500;color:var(--ink)}.case li b::after{content:"："}
+.plan .case li{border:0;background:var(--paper);padding:12px 14px;font-size:11.5px;line-height:1.7;color:var(--sub);letter-spacing:.02em}
+.plan .case li:last-child:nth-child(odd){grid-column:1/-1}
+.case li b{display:block;font-weight:500;font-size:12.5px;color:var(--ink);margin-bottom:3px;letter-spacing:.04em}
 .svc-note{font-size:13px;color:var(--sub);margin:22px 0 0;line-height:1.9}
 .plan li{border-bottom:1px solid var(--line);padding:12px 0;font-size:14px;line-height:1.8}
 .plan .price{font-family:var(--en);font-size:44px;font-weight:300}
@@ -316,6 +317,7 @@ footer .logo{color:#fff;font-size:22px}
   .sign-grid{grid-template-columns:1fr}
   .sign{border-right:0}
   .nums,.svc,.case-grid{grid-template-columns:1fr}
+  .plan .case ul{grid-template-columns:1fr}
   .cases{margin:50px 0 0}
   .num{padding:34px 0}
   .num + .num{padding-left:0;border-left:0}
